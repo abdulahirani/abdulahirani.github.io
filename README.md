@@ -14,7 +14,8 @@ Professional portfolio website for Gund Katira (Muhammad Naeem), developer & cre
   media, AI detection / ScanDeepFake, AI workflows)
 - Projects (with status badges: Live / In Review / In Progress / Completed / Ongoing)
   - NuvoraPK, Rewarder, YouTube Bulk Unsubscribe, Paint Slide Animals,
-    ScanDeepFake, City Biz Guide, KDP Children's Books,
+    ScanDeepFake, City Biz Guide, Experts Opinion, Pump and Lactation Guide,
+    Small SEO Tools, Best SEO Tools, KDP Children's Books,
     Google Maps Local Guide
 - Services — What I Can Do for Your Company
 - Company Profile section
