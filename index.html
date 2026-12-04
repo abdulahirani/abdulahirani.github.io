@@ -26,8 +26,16 @@
 </header>
 
 <!-- HERO -->
-<section class="hero">
-  <div class="wrap">
+<section class="hero" id="top">
+  <div class="hero-scene" aria-hidden="true">
+    <span class="orb orb-1" data-depth="18"></span>
+    <span class="orb orb-2" data-depth="30"></span>
+    <span class="orb orb-3" data-depth="12"></span>
+    <span class="shape shape-ring" data-depth="24"></span>
+    <span class="shape shape-square" data-depth="36"></span>
+    <span class="shape shape-dot" data-depth="14"></span>
+  </div>
+  <div class="wrap hero-content">
     <p class="eyebrow">Developer &amp; Creator — Pakistan</p>
     <h1>Gund Katira</h1>
     <p class="real-name">Muhammad Naeem</p>
@@ -40,11 +48,17 @@
       <a class="btn" href="mailto:business.gundkatira@gmail.com">business.gundkatira@gmail.com</a>
       <a class="btn" href="https://github.com/abdulahirani" target="_blank" rel="noopener">GitHub</a>
     </div>
+    <div class="stats">
+      <div class="stat"><span class="stat-num" data-count="9">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Browser stores</span></div>
+      <div class="stat"><span class="stat-num" data-count="100" data-suffix="+">0</span><span class="stat-label">AI clips created</span></div>
+      <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">Local Guide level</span></div>
+    </div>
   </div>
 </section>
 
 <!-- ABOUT -->
-<section id="about" class="section">
+<section id="about" class="section reveal">
   <div class="wrap">
     <h2>About</h2>
     <p>I am a developer and creator building owned products from Pakistan — apps, browser extensions, e-commerce, games, books and content. My focus is on products I own end to end, with real payment rails that work from Pakistan, instead of platforms that promise to pay and never do.</p>
@@ -53,7 +67,7 @@
 </section>
 
 <!-- AI EXPERTISE -->
-<section id="ai" class="section alt">
+<section id="ai" class="section alt reveal">
   <div class="wrap">
     <h2>AI Expertise — Working with AI</h2>
     <p class="section-intro">AI is my daily working tool, not a buzzword. I use AI end to end — to build, to create, to check, and to ship — and every product on this page was built that way.</p>
@@ -93,7 +107,7 @@
      To change a status: change the badge class/text only.
      Status classes: live | review | progress | completed | ongoing
      ============================================================ -->
-<section id="projects" class="section">
+<section id="projects" class="section reveal">
   <div class="wrap">
     <h2>Projects</h2>
     <p class="section-intro">What I am building — live products, work in progress, and work in review.</p>
@@ -179,7 +193,7 @@
 </section>
 
 <!-- SERVICES / WHAT I CAN DO FOR YOUR COMPANY -->
-<section id="services" class="section">
+<section id="services" class="section reveal">
   <div class="wrap">
     <h2>What I Can Do for Your Company</h2>
     <p class="section-intro">Hire me for one of these — or for a product that combines several of them.</p>
@@ -219,7 +233,7 @@
 </section>
 
 <!-- COMPANY PROFILE -->
-<section id="company" class="section alt">
+<section id="company" class="section alt reveal">
   <div class="wrap">
     <h2>Gund Katira — Company Profile</h2>
     <p>Gund Katira is a one-person product studio from Pakistan. The same work above is our company work — every kind of project under one roof:</p>
@@ -236,7 +250,7 @@
 </section>
 
 <!-- SKILLS -->
-<section id="skills" class="section">
+<section id="skills" class="section reveal">
   <div class="wrap">
     <h2>Skills</h2>
     <div class="tags">
@@ -246,11 +260,19 @@
     <div class="tags ai-tags">
       <span>Prompt Engineering</span><span>AI-Assisted Development</span><span>AI Image / Video Generation</span><span>AI Content Workflows</span><span>AI Detection</span>
     </div>
+    <h3 class="skills-sub">Focus</h3>
+    <div class="bars">
+      <div class="bar-row"><span>AI-assisted development</span><div class="bar"><i style="--w:88%"></i></div><em>Daily use</em></div>
+      <div class="bar-row"><span>JavaScript</span><div class="bar"><i style="--w:82%"></i></div><em>Core</em></div>
+      <div class="bar-row"><span>HTML / CSS</span><div class="bar"><i style="--w:85%"></i></div><em>Core</em></div>
+      <div class="bar-row"><span>Flutter</span><div class="bar"><i style="--w:76%"></i></div><em>Core</em></div>
+      <div class="bar-row"><span>SEO &amp; content</span><div class="bar"><i style="--w:80%"></i></div><em>Regular</em></div>
+    </div>
   </div>
 </section>
 
 <!-- HIRE ME -->
-<section id="hire" class="section hire">
+<section id="hire" class="section hire reveal">
   <div class="wrap hire-inner">
     <h2>Hire Me / Work With Me</h2>
     <p>I am available for full-time roles and freelance projects. If your company needs someone who can build with AI, ship real products, and keep improving them — let&rsquo;s talk.</p>
@@ -263,7 +285,7 @@
 </section>
 
 <!-- CONTACT -->
-<section id="contact" class="section alt">
+<section id="contact" class="section alt reveal">
   <div class="wrap">
     <h2>Contact</h2>
     <p>For work, collaborations and business enquiries:</p>
@@ -278,5 +300,6 @@
   </div>
 </footer>
 
+<script src="main.js" defer></script>
 </body>
 </html>
