@@ -1,0 +1,95 @@
+/* Gund Katira portfolio — dark professional theme */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg: #0f1115;
+  --bg-alt: #171a21;
+  --card: #1c2029;
+  --text: #e8eaf0;
+  --muted: #a7adbd;
+  --accent: #4f9cf9;
+  --accent-soft: #1d3a5f;
+  --border: #2a2f3a;
+  --green: #2fbf71;
+  --amber: #e8a13a;
+  --blue: #4f9cf9;
+  --grey: #8a93a6;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(15, 17, 21, 0.92);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+.logo { color: var(--text); font-weight: 800; font-size: 1.15rem; }
+.logo:hover { text-decoration: none; }
+nav a { color: var(--muted); margin-left: 18px; font-size: 0.95rem; }
+nav a:hover { color: var(--text); text-decoration: none; }
+
+.hero { padding: 72px 0 56px; background: linear-gradient(180deg, #141a26, var(--bg)); }
+.eyebrow { color: var(--accent); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 0.85rem; }
+.hero h1 { font-size: 3rem; line-height: 1.1; margin: 8px 0 0; }
+.real-name { color: var(--muted); font-size: 1.1rem; margin-top: 4px; }
+.tagline { font-size: 1.15rem; color: #c9cedb; max-width: 640px; margin-top: 16px; }
+.hero-actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-block; padding: 10px 18px; border-radius: 8px;
+  border: 1px solid var(--border); color: var(--text); background: var(--card);
+}
+.btn:hover { text-decoration: none; border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+.section { padding: 48px 0; }
+.section.alt { background: var(--bg-alt); }
+.section h2 { font-size: 1.7rem; margin-bottom: 14px; }
+.section p { margin-bottom: 12px; max-width: 760px; }
+.section-intro { color: var(--muted); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; margin-top: 20px; }
+.card {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 12px; padding: 20px;
+}
+.card h3 { font-size: 1.2rem; margin: 10px 0 8px; }
+.card p { font-size: 0.96rem; color: #c9cedb; }
+.card .meta { color: var(--muted); font-size: 0.85rem; margin-top: 10px; }
+.card .links { font-size: 0.9rem; margin-top: 6px; line-height: 1.7; }
+
+.badge {
+  display: inline-block; font-size: 0.75rem; font-weight: 700;
+  letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 3px 10px; border-radius: 999px; color: #fff;
+}
+.badge.live { background: var(--green); }
+.badge.review { background: var(--amber); color: #201600; }
+.badge.progress { background: var(--blue); }
+.badge.completed { background: var(--grey); }
+.badge.ongoing { background: #6c5ce7; }
+
+.company-list { margin: 0 0 14px 20px; }
+.company-list li { margin-bottom: 6px; }
+
+.tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.tags span {
+  background: var(--card); border: 1px solid var(--border);
+  padding: 8px 14px; border-radius: 999px; font-size: 0.95rem;
+}
+
+footer { border-top: 1px solid var(--border); padding: 24px 0; color: var(--muted); font-size: 0.9rem; }
+
+@media (max-width: 640px) {
+  .hero { padding: 48px 0 40px; }
+  .hero h1 { font-size: 2.2rem; }
+  nav a { margin-left: 12px; font-size: 0.88rem; }
+}
