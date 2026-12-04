@@ -7,14 +7,21 @@ Professional portfolio website for Gund Katira (Muhammad Naeem), developer & cre
 
 ## What is on the site
 
-- Hero: Gund Katira (Muhammad Naeem), Developer & Creator, Pakistan
+- Hero: Gund Katira (Muhammad Naeem), Developer & Creator, Pakistan — with
+  Download CV and Hire Me buttons
 - About
+- AI Expertise — Working with AI (AI-assisted development, AI content &
+  media, AI detection / ScanDeepFake, AI workflows)
 - Projects (with status badges: Live / In Review / In Progress / Completed / Ongoing)
   - NuvoraPK, Rewarder, YouTube Bulk Unsubscribe, Paint Slide Animals,
     ScanDeepFake, City Biz Guide, Experts Opinion, KDP Children's Books,
     Google Maps Local Guide
+- Services — What I Can Do for Your Company
 - Company Profile section
-- Skills, Contact, Footer
+- Skills (including AI skills: Prompt Engineering, AI-Assisted Development,
+  AI Image / Video Generation, AI Content Workflows, AI Detection)
+- Hire Me call-to-action, Contact, Footer
+- `cv.html` — one-page CV (print / save as PDF from the browser)
 
 ## How to update it later
 
