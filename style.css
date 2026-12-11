@@ -426,7 +426,35 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; color: var(--mute
 }
 .reveal.visible .bar i { width: var(--w); }
 
+/* ---------- My Apps store page ---------- */
+.page-hero {
+  padding: 72px 0 48px;
+  background:
+    radial-gradient(900px 480px at 85% -10%, rgba(124, 92, 255, 0.22), transparent 60%),
+    radial-gradient(760px 420px at 8% 108%, rgba(20, 184, 166, 0.20), transparent 60%),
+    linear-gradient(180deg, #0a1224, var(--bg));
+}
+.page-hero h1 { font-size: 2.8rem; letter-spacing: -0.02em; margin: 14px 0 0; }
+.page-hero .section-intro { font-size: 1.1rem; margin-top: 12px; }
+nav a.active { color: var(--text); font-weight: 700; }
+/* Store-style app icon tile (letter tile; no app images are hosted here) */
+.app-icon {
+  width: 64px; height: 64px; border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.9rem; font-weight: 800; color: #fff;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+.app-icon.nuvora { background: linear-gradient(135deg, var(--teal), var(--cyan)); }
+.app-icon.scandf { background: linear-gradient(135deg, #7c5cff, #4f9cf9); }
+.app-icon.sudoku { background: linear-gradient(135deg, #ff2e93, #a855f7); }
+.app-icon.wordfind { background: linear-gradient(135deg, #f97316, #e8a13a); }
+.app-card .badge { margin-top: 16px; }
+.store-note { color: var(--muted); font-size: 0.95rem; margin-top: 28px; }
+
 /* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .page-hero { padding: 48px 0 32px; }
+  .page-hero h1 { font-size: 2.1rem; }
 @media (max-width: 640px) {
   .hero { padding: 64px 0 56px; }
   .hero h1 { font-size: 2.6rem; }
