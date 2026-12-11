@@ -222,10 +222,25 @@ nav a:hover { color: var(--text); text-decoration: none; }
 /* ---------- Profile photo (hero) — circular, like a standard portfolio profile picture ---------- */
 .profile-photo {
   display: block; margin: 0 auto 22px;
-  width: 180px; height: 180px; object-fit: cover; object-position: center 15%;
+  width: 200px; height: 200px; object-fit: cover; object-position: center 15%;
   border-radius: 50%;
   border: 3px solid rgba(45, 212, 191, 0.65);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 0 6px rgba(45, 212, 191, 0.1);
+}
+
+/* ---------- About (photo + bio) ---------- */
+.about-wrap { display: flex; gap: 28px; align-items: flex-start; }
+.about-photo {
+  width: 160px; height: 160px; object-fit: cover; object-position: center 15%;
+  border-radius: 50%; flex-shrink: 0; margin-top: 6px;
+  border: 3px solid rgba(45, 212, 191, 0.65);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(45, 212, 191, 0.08);
+}
+.about-text { flex: 1; }
+.about-text h2 { margin-top: 0; }
+@media (max-width: 640px) {
+  .about-wrap { flex-direction: column; align-items: center; text-align: center; }
+  .about-photo { margin-top: 0; }
 }
 
 /* ---------- Sections ---------- */
