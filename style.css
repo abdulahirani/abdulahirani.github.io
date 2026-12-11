@@ -337,6 +337,11 @@ footer { border-top: 1px solid var(--border); padding: 26px 0; color: var(--mute
   margin: 0;
   transition-delay: 0s;
 }
+/* Front card floats: soft diffused shadow + teal edge, like the Dribbble shot. */
+#projects.carousel-mode .grid .card.caro-active {
+  border-color: rgba(45, 212, 191, 0.45);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55), 0 0 40px rgba(6, 182, 212, 0.12);
+}
 
 /* ---------- Scroll reveal (JS adds .visible) ---------- */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.22, .61, .36, 1); }

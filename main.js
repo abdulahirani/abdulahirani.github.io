@@ -223,22 +223,25 @@
     projectCards.forEach(function (card, i) {
       var off = i - activeIndex;
       var abs = Math.abs(off);
+      card.classList.toggle('caro-active', i === activeIndex);
       if (abs > 2) {
         card.style.opacity = '0';
         card.style.visibility = 'hidden';
         card.style.pointerEvents = 'none';
         card.style.zIndex = '1';
-        card.style.transform = 'translateX(-50%) translateX(' + (off * 72) + '%) scale(0.6) rotateY(' + (off * 22) + 'deg)';
+        card.style.transform = 'translateX(-50%) translateX(' + (off * 50) + '%) scale(0.6)';
         return;
       }
-      var scale = 1 - abs * 0.14;
+      var scale = 1 - abs * 0.18;
       var opacity = 1 - abs * 0.32;
       card.style.opacity = opacity.toFixed(2);
       card.style.visibility = 'visible';
       card.style.pointerEvents = 'auto';
       card.style.zIndex = String(20 - abs);
+      // No rotateY: the Dribbble cards stay upright and front-on; depth
+      // comes only from overlap, scale and shadow.
       card.style.transform =
-        'translateX(-50%) translateX(' + (off * 72) + '%) scale(' + scale.toFixed(3) + ') rotateY(' + (off * 22) + 'deg)';
+        'translateX(-50%) translateX(' + (off * 50) + '%) scale(' + scale.toFixed(3) + ')';
     });
     updateCount();
   }
@@ -292,14 +295,33 @@
   }
 
   viewBtns.forEach(function (b) {
-    b.addEventListener('click', function () { setView(b.getAttribute('data-view')); });
+    b.addEventListener('click', function () { noteInteract(); setView(b.getAttribute('data-view')); });
   });
-  if (caroPrev) caroPrev.addEventListener('click', function () { goTo(activeIndex - 1); });
-  if (caroNext) caroNext.addEventListener('click', function () { goTo(activeIndex + 1); });
+  if (caroPrev) caroPrev.addEventListener('click', function () { noteInteract(); goTo(activeIndex - 1); });
+  if (caroNext) caroNext.addEventListener('click', function () { noteInteract(); goTo(activeIndex + 1); });
+
+  // Auto-advance like the Dribbble loop: every 5s, only while the carousel
+  // is on screen and the tab is visible; pauses 8s after any interaction.
+  var lastInteract = 0;
+  var autoTimer = null;
+  function noteInteract() { lastInteract = Date.now(); }
+  function startAuto() {
+    if (autoTimer) return;
+    autoTimer = setInterval(function () {
+      if (currentView !== 'carousel') return;
+      if (document.visibilityState !== 'visible') return;
+      if (Date.now() - lastInteract < 8000) return;
+      if (!projectsSection) return;
+      var r = projectsSection.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      goTo(activeIndex + 1 >= projectCards.length ? 0 : activeIndex + 1);
+    }, 5000);
+  }
+  startAuto();
 
   // Swipe (touch) + drag (mouse) on the carousel viewport.
   var dragStartX = null, dragDX = 0, dragging = false;
-  function dragStart(x) { dragStartX = x; dragDX = 0; dragging = true; }
+  function dragStart(x) { noteInteract(); dragStartX = x; dragDX = 0; dragging = true; }
   function dragMove(x) { if (dragging) dragDX = x - dragStartX; }
   function dragEnd() {
     if (!dragging) return;
@@ -344,8 +366,8 @@
 
   document.addEventListener('keydown', function (e) {
     if (currentView !== 'carousel') return;
-    if (e.key === 'ArrowLeft') goTo(activeIndex - 1);
-    else if (e.key === 'ArrowRight') goTo(activeIndex + 1);
+    if (e.key === 'ArrowLeft') { noteInteract(); goTo(activeIndex - 1); }
+    else if (e.key === 'ArrowRight') { noteInteract(); goTo(activeIndex + 1); }
   });
   window.addEventListener('resize', measureCarouselHeight);
   window.addEventListener('load', measureCarouselHeight);
