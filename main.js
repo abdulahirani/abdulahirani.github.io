@@ -197,6 +197,162 @@
     counters.forEach(runCounter);
   }
 
+  /* ---------- Projects: Grid / 3D Carousel multi-view ----------
+     Coverflow carousel: the active card is centred and full-size, the
+     neighbours peek from the sides, smaller, tilted and faded. Swipe /
+     drag, arrows, dots counter and keyboard all move it. Default is
+     Carousel on phones (<=640px) and Grid on desktop; the toggle
+     overrides it. */
+  var projectsSection = document.getElementById('projects');
+  var projectsGrid = projectsSection ? projectsSection.querySelector('.grid') : null;
+  var projectCards = projectsGrid ? Array.prototype.slice.call(projectsGrid.querySelectorAll('.card')) : [];
+  var viewBtns = projectsSection ? projectsSection.querySelectorAll('.view-btn') : [];
+  var caroPrev = document.getElementById('caro-prev');
+  var caroNext = document.getElementById('caro-next');
+  var caroCount = document.getElementById('caro-count');
+  var caroControls = projectsSection ? projectsSection.querySelector('.carousel-controls') : null;
+  var activeIndex = 0;
+  var currentView = 'grid';
+  var suppressClick = false;
+
+  function updateCount() {
+    if (caroCount) caroCount.textContent = (activeIndex + 1) + ' / ' + projectCards.length;
+  }
+
+  function positionCards() {
+    projectCards.forEach(function (card, i) {
+      var off = i - activeIndex;
+      var abs = Math.abs(off);
+      if (abs > 2) {
+        card.style.opacity = '0';
+        card.style.visibility = 'hidden';
+        card.style.pointerEvents = 'none';
+        card.style.zIndex = '1';
+        card.style.transform = 'translateX(-50%) translateX(' + (off * 72) + '%) scale(0.6) rotateY(' + (off * 22) + 'deg)';
+        return;
+      }
+      var scale = 1 - abs * 0.14;
+      var opacity = 1 - abs * 0.32;
+      card.style.opacity = opacity.toFixed(2);
+      card.style.visibility = 'visible';
+      card.style.pointerEvents = 'auto';
+      card.style.zIndex = String(20 - abs);
+      card.style.transform =
+        'translateX(-50%) translateX(' + (off * 72) + '%) scale(' + scale.toFixed(3) + ') rotateY(' + (off * 22) + 'deg)';
+    });
+    updateCount();
+  }
+
+  function measureCarouselHeight() {
+    if (!projectsGrid || currentView !== 'carousel') return;
+    var max = 0;
+    projectCards.forEach(function (card) {
+      var h = card.offsetHeight;
+      if (h > max) max = h;
+    });
+    if (max > 0) projectsGrid.style.height = max + 'px';
+  }
+
+  function goTo(index) {
+    if (!projectCards.length) return;
+    activeIndex = Math.max(0, Math.min(projectCards.length - 1, index));
+    positionCards();
+  }
+
+  function setView(view) {
+    if (!projectsSection || !projectCards.length) return;
+    currentView = view;
+    var isCarousel = view === 'carousel';
+    projectsSection.classList.toggle('carousel-mode', isCarousel);
+    if (caroControls) caroControls.hidden = !isCarousel;
+    viewBtns.forEach(function (b) {
+      b.classList.toggle('active', b.getAttribute('data-view') === view);
+    });
+    if (isCarousel) {
+      projectsGrid.style.height = '';
+      positionCards();
+      requestAnimationFrame(function () {
+        measureCarouselHeight();
+        setTimeout(measureCarouselHeight, 350);
+      });
+    } else {
+      projectsGrid.style.height = '';
+      // Clear inline carousel styles without a fly-back animation.
+      projectCards.forEach(function (card) { card.style.transition = 'none'; });
+      projectCards.forEach(function (card) {
+        card.style.opacity = '';
+        card.style.visibility = '';
+        card.style.pointerEvents = '';
+        card.style.zIndex = '';
+        card.style.transform = '';
+      });
+      void projectsGrid.offsetHeight;
+      projectCards.forEach(function (card) { card.style.transition = ''; });
+    }
+  }
+
+  viewBtns.forEach(function (b) {
+    b.addEventListener('click', function () { setView(b.getAttribute('data-view')); });
+  });
+  if (caroPrev) caroPrev.addEventListener('click', function () { goTo(activeIndex - 1); });
+  if (caroNext) caroNext.addEventListener('click', function () { goTo(activeIndex + 1); });
+
+  // Swipe (touch) + drag (mouse) on the carousel viewport.
+  var dragStartX = null, dragDX = 0, dragging = false;
+  function dragStart(x) { dragStartX = x; dragDX = 0; dragging = true; }
+  function dragMove(x) { if (dragging) dragDX = x - dragStartX; }
+  function dragEnd() {
+    if (!dragging) return;
+    dragging = false;
+    if (Math.abs(dragDX) > 60) {
+      suppressClick = true;
+      setTimeout(function () { suppressClick = false; }, 80);
+      if (dragDX < 0) goTo(activeIndex + 1); else goTo(activeIndex - 1);
+    }
+    dragDX = 0;
+  }
+  if (projectsGrid) {
+    projectsGrid.addEventListener('touchstart', function (e) {
+      if (currentView !== 'carousel') return;
+      dragStart(e.touches[0].clientX);
+    }, { passive: true });
+    projectsGrid.addEventListener('touchmove', function (e) {
+      if (currentView !== 'carousel') return;
+      dragMove(e.touches[0].clientX);
+    }, { passive: true });
+    projectsGrid.addEventListener('touchend', function () {
+      if (currentView !== 'carousel') return;
+      dragEnd();
+    });
+    projectsGrid.addEventListener('mousedown', function (e) {
+      if (currentView !== 'carousel') return;
+      dragStart(e.clientX);
+    });
+    window.addEventListener('mousemove', function (e) {
+      if (currentView !== 'carousel') return;
+      dragMove(e.clientX);
+    });
+    window.addEventListener('mouseup', function () {
+      if (currentView !== 'carousel') return;
+      dragEnd();
+    });
+    // A swipe/drag must not also trigger the link under the finger.
+    projectsGrid.addEventListener('click', function (e) {
+      if (suppressClick) { e.preventDefault(); e.stopPropagation(); suppressClick = false; }
+    }, true);
+  }
+
+  document.addEventListener('keydown', function (e) {
+    if (currentView !== 'carousel') return;
+    if (e.key === 'ArrowLeft') goTo(activeIndex - 1);
+    else if (e.key === 'ArrowRight') goTo(activeIndex + 1);
+  });
+  window.addEventListener('resize', measureCarouselHeight);
+  window.addEventListener('load', measureCarouselHeight);
+
+  // Default view: Carousel on phones, Grid on desktop.
+  setView(window.matchMedia('(max-width: 640px)').matches ? 'carousel' : 'grid');
+
   if (reduced || !finePointer) return; // No tilt / parallax on touch or reduced motion.
 
   /* ---------- 3D tilt on project + service cards ---------- */

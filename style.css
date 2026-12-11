@@ -291,6 +291,53 @@ nav a:hover { color: var(--text); text-decoration: none; }
 
 footer { border-top: 1px solid var(--border); padding: 26px 0; color: var(--muted); font-size: 0.9rem; }
 
+/* ---------- Projects view toggle + 3D card carousel ---------- */
+.view-toggle {
+  display: inline-flex; gap: 4px; margin-top: 18px;
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 999px; padding: 4px;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.view-btn {
+  border: 0; background: transparent; color: var(--muted);
+  font: inherit; font-size: 0.9rem; font-weight: 600;
+  padding: 8px 18px; border-radius: 999px; cursor: pointer;
+  transition: background .25s ease, color .25s ease;
+}
+.view-btn.active {
+  background: linear-gradient(135deg, var(--teal), var(--cyan));
+  color: #04121a;
+}
+.view-btn:focus-visible, .caro-btn:focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+
+.carousel-controls { display: none; align-items: center; justify-content: center; gap: 18px; margin-top: 20px; }
+#projects.carousel-mode .carousel-controls { display: flex; }
+.caro-btn {
+  width: 48px; height: 48px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--card); color: var(--text);
+  font-size: 1.6rem; line-height: 1; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  transition: border-color .2s ease, transform .2s ease, background .2s ease;
+}
+.caro-btn:hover { border-color: rgba(45, 212, 191, 0.55); transform: scale(1.06); }
+.caro-count { color: var(--muted); font-size: 0.95rem; font-weight: 600; min-width: 64px; text-align: center; }
+
+/* Carousel mode: the grid becomes a 3D coverflow viewport. Card
+   transforms, opacity and z-index are set inline by JS. */
+#projects.carousel-mode .grid {
+  display: block; position: relative; overflow: hidden;
+  perspective: 1200px; margin-top: 24px;
+  transition: height .45s cubic-bezier(.22, .61, .36, 1);
+  touch-action: pan-y;
+}
+#projects.carousel-mode .grid .card {
+  position: absolute; left: 50%; top: 0;
+  width: min(84vw, 400px);
+  margin: 0;
+  transition-delay: 0s;
+}
+
 /* ---------- Scroll reveal (JS adds .visible) ---------- */
 .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s cubic-bezier(.22, .61, .36, 1); }
 .reveal.visible { opacity: 1; transform: translateY(0); }

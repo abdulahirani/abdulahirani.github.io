@@ -129,6 +129,11 @@
     <h2>Projects</h2>
     <p class="section-intro">What I am building — live products, work in progress, and work in review.</p>
 
+    <div class="view-toggle" role="group" aria-label="Projects view">
+      <button type="button" class="view-btn active" data-view="grid">Grid view</button>
+      <button type="button" class="view-btn" data-view="carousel">Carousel</button>
+    </div>
+
     <div class="grid">
 
       <article class="card featured">
@@ -279,6 +284,12 @@
         <p class="meta">Google Maps · Local Guide</p>
       </article>
 
+    </div>
+
+    <div class="carousel-controls" hidden>
+      <button type="button" class="caro-btn" id="caro-prev" aria-label="Previous project">&#8249;</button>
+      <span class="caro-count" id="caro-count">1 / 18</span>
+      <button type="button" class="caro-btn" id="caro-next" aria-label="Next project">&#8250;</button>
     </div>
   </div>
 </section>
