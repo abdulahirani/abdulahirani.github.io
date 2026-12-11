@@ -148,6 +148,10 @@
   /* ---------- Scroll reveal (sections fade + rise, staggered cards) ---------- */
   var revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduced) {
+    // Threshold 0 (not 0.12): the Projects section is very tall on mobile
+    // (18 cards in one column), so a 12% visibility threshold can never be
+    // reached and the section would stay invisible forever. With threshold 0
+    // it reveals as soon as any part enters the viewport.
     var revealObserver = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (!entry.isIntersecting) return;
@@ -157,7 +161,7 @@
         setTimeout(function () { el.classList.add('settled'); }, 900);
         revealObserver.unobserve(el);
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
     revealEls.forEach(function (el) { revealObserver.observe(el); });
   } else {
     // No observer, or reduced motion: show everything at once.
