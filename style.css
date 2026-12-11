@@ -291,6 +291,15 @@ nav a:hover { color: var(--text); text-decoration: none; }
 
 footer { border-top: 1px solid var(--border); padding: 26px 0; color: var(--muted); font-size: 0.9rem; }
 
+/* ---------- Share / QR code ---------- */
+.share-block { margin-top: 22px; }
+.qr-code {
+  display: block; width: 180px; height: 180px;
+  border-radius: 12px; border: 1px solid var(--border);
+  background: #fff; padding: 8px; margin-top: 10px;
+}
+.qr-caption { color: var(--muted); font-size: 0.9rem; margin-top: 8px; }
+
 /* ---------- Projects view toggle + 3D card carousel ---------- */
 .view-toggle {
   display: inline-flex; gap: 4px; margin-top: 18px;
