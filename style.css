@@ -219,13 +219,13 @@ nav a:hover { color: var(--text); text-decoration: none; }
 .marquee-track span::after { content: "◆"; margin-left: 44px; color: var(--teal); font-size: 0.7rem; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 
-/* ---------- Profile photo (hero) ---------- */
+/* ---------- Profile photo (hero) — circular, like a standard portfolio profile picture ---------- */
 .profile-photo {
   display: block; margin: 0 auto 22px;
-  width: 200px; height: 266px; object-fit: cover;
-  border-radius: 20px;
-  border: 2px solid rgba(45, 212, 191, 0.55);
-  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.5), 0 0 0 6px rgba(45, 212, 191, 0.08);
+  width: 180px; height: 180px; object-fit: cover; object-position: center 15%;
+  border-radius: 50%;
+  border: 3px solid rgba(45, 212, 191, 0.65);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 0 6px rgba(45, 212, 191, 0.1);
 }
 
 /* ---------- Sections ---------- */
