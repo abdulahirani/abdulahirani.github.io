@@ -248,18 +248,20 @@
 
   function measureCarouselHeight() {
     if (!projectsGrid || currentView !== 'carousel') return;
-    var max = 0;
-    projectCards.forEach(function (card) {
-      var h = card.offsetHeight;
-      if (h > max) max = h;
-    });
-    if (max > 0) projectsGrid.style.height = max + 'px';
+    // Hug the ACTIVE card only (not the tallest card): otherwise short
+    // cards leave a large empty gap above the arrow/counter row.
+    var active = projectCards[activeIndex];
+    if (active) {
+      var h = active.offsetHeight;
+      if (h > 0) projectsGrid.style.height = h + 'px';
+    }
   }
 
   function goTo(index) {
     if (!projectCards.length) return;
     activeIndex = Math.max(0, Math.min(projectCards.length - 1, index));
     positionCards();
+    if (currentView === 'carousel') measureCarouselHeight();
   }
 
   function setView(view) {
