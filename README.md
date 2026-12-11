@@ -13,10 +13,13 @@ Professional portfolio website for Gund Katira (Muhammad Naeem), developer & cre
 - AI Expertise — Working with AI (AI-assisted development, AI content &
   media, AI detection / ScanDeepFake, AI workflows)
 - Projects (with status badges: Live / In Review / In Progress / Completed / Ongoing)
-  - NuvoraPK, Rewarder, YouTube Bulk Unsubscribe, Paint Slide Animals,
-    ScanDeepFake, City Biz Guide, Experts Opinion, Pump and Lactation Guide,
-    Small SEO Tools, Best SEO Tools, KDP Children's Books,
-    Google Maps Local Guide
+  - NuvoraPK, ScanDeepFake (In Review, Amazon), Sudoku Daily (In Review,
+    Amazon), Word Find (In Progress), Rewarder, YouTube Bulk Unsubscribe
+    (Live on Firefox), Waffle — Free Ad Blocker (In Review), PlayStore ASO
+    Toolkit (Completed v1.0.0), DealKaro / CouponNest (Live), GoldenWin Casino
+    (Live), Paint Slide Animals, City Biz Guide, Experts Opinion, Pump and
+    Lactation Guide, Small SEO Tools, Best SEO Tools, KDP Children's Books
+    (4 books live), Google Maps Local Guide (Level 7)
 - Services — What I Can Do for Your Company
 - Company Profile section
 - Skills (including AI skills: Prompt Engineering, AI-Assisted Development,

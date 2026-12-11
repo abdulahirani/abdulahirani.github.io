@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gund Katira — Developer &amp; Creator</title>
-<meta name="description" content="Gund Katira (Muhammad Naeem) — developer & creator from Pakistan. AI-assisted development, apps, browser extensions, e-commerce stores, games, books and blogs.">
+<title>Gund Katira — Developer &amp; Creator | Apps, Games, Extensions &amp; Stores</title>
+<meta name="description" content="Gund Katira (Muhammad Naeem) — developer & creator from Pakistan. AI-assisted development, apps, browser extensions, e-commerce stores, games, books and blogs — real products, shipped.">
 <meta property="og:title" content="Gund Katira — Developer & Creator">
 <meta property="og:description" content="AI-assisted developer from Pakistan. Apps, browser extensions, e-commerce stores, games and books — real products, shipped.">
 <link rel="stylesheet" href="style.css">
@@ -27,17 +27,25 @@
 
 <!-- HERO -->
 <section class="hero" id="top">
+  <canvas id="hero-canvas" aria-hidden="true"></canvas>
+  <div class="hero-grid" aria-hidden="true"></div>
   <div class="hero-scene" aria-hidden="true">
     <span class="orb orb-1" data-depth="18"></span>
     <span class="orb orb-2" data-depth="30"></span>
     <span class="orb orb-3" data-depth="12"></span>
+    <div class="cube" data-depth="26" aria-hidden="true">
+      <span class="face front"></span><span class="face back"></span>
+      <span class="face right"></span><span class="face left"></span>
+      <span class="face top"></span><span class="face bottom"></span>
+    </div>
     <span class="shape shape-ring" data-depth="24"></span>
+    <span class="shape shape-ring ring-2" data-depth="34"></span>
     <span class="shape shape-square" data-depth="36"></span>
     <span class="shape shape-dot" data-depth="14"></span>
   </div>
   <div class="wrap hero-content">
     <p class="eyebrow">Developer &amp; Creator — Pakistan</p>
-    <h1>Gund Katira</h1>
+    <h1><span class="name-gradient">Gund Katira</span></h1>
     <p class="real-name">Muhammad Naeem</p>
     <p class="tagline">I build owned products with AI: apps, browser extensions, e-commerce stores, games, books and blogs — real products, shipped from Pakistan.</p>
     <p class="hero-sub">Available for full-time work and freelance projects — AI-assisted development, from idea to a live product.</p>
@@ -49,20 +57,29 @@
       <a class="btn" href="https://github.com/abdulahirani" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="stats">
-      <div class="stat"><span class="stat-num" data-count="13">0</span><span class="stat-label">Projects</span></div>
-      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Browser stores</span></div>
+      <div class="stat"><span class="stat-num" data-count="18">0</span><span class="stat-label">Projects</span></div>
+      <div class="stat"><span class="stat-num" data-count="3">0</span><span class="stat-label">Browser extensions</span></div>
       <div class="stat"><span class="stat-num" data-count="100" data-suffix="+">0</span><span class="stat-label">AI clips created</span></div>
       <div class="stat"><span class="stat-num" data-count="7">0</span><span class="stat-label">Local Guide level</span></div>
     </div>
+    <a class="scroll-hint" href="#about" aria-label="Scroll to About"><span></span>Scroll</a>
   </div>
 </section>
+
+<!-- TECH MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Flutter</span><span>Unity</span><span>Android</span><span>JavaScript</span><span>Supabase</span><span>Cloudflare</span><span>AI-Assisted Development</span><span>Browser Extensions</span><span>E-commerce</span><span>SEO</span><span>GitHub</span><span>KDP</span>
+    <span>Flutter</span><span>Unity</span><span>Android</span><span>JavaScript</span><span>Supabase</span><span>Cloudflare</span><span>AI-Assisted Development</span><span>Browser Extensions</span><span>E-commerce</span><span>SEO</span><span>GitHub</span><span>KDP</span>
+  </div>
+</div>
 
 <!-- ABOUT -->
 <section id="about" class="section reveal">
   <div class="wrap">
     <h2>About</h2>
     <p>I am a developer and creator building owned products from Pakistan — apps, browser extensions, e-commerce, games, books and content. My focus is on products I own end to end, with real payment rails that work from Pakistan, instead of platforms that promise to pay and never do.</p>
-    <p>I have been building and learning online since 2008. Today my work spans a live e-commerce store, a reward app, browser extensions published on Firefox, Opera and Edge, web games, children's books on Kindle, and local SEO blogs for my city, Kharian.</p>
+    <p>I have been building and learning online since 2008. Today my work spans a live e-commerce store, AI apps in review on Amazon, a reward app, browser extensions on Firefox, Opera and Edge, Android games in Unity, a coupon deals site, children&rsquo;s books on Kindle, and local SEO blogs for my city, Kharian.</p>
   </div>
 </section>
 
@@ -114,12 +131,34 @@
 
     <div class="grid">
 
-      <article class="card">
+      <article class="card featured">
         <span class="badge live">Live</span>
         <h3>NuvoraPK</h3>
         <p>E-commerce store rebuild (Toy Company) — rebuilt from scratch to cut maintenance cost and take full development and management in-house. Live store with COD, JazzCash / Easypaisa and bank transfer.</p>
         <p class="meta">Supabase · Cloudflare · GitHub</p>
         <p class="links"><a href="https://nuvorapk.bond" target="_blank" rel="noopener">nuvorapk.bond</a> · Amazon Appstore live</p>
+      </article>
+
+      <article class="card featured">
+        <span class="badge review">In Review — Amazon</span>
+        <h3>ScanDeepFake</h3>
+        <p>Real AI deepfake detection app — a trained detector with a fail-closed result instead of a made-up verdict, and a server-side daily scan quota. v1.5.1 submitted to Amazon 10 Dec 2026.</p>
+        <p class="meta">AI detection · Unity Ads · Android</p>
+        <p class="links"><a href="https://scandeepfake.web.app" target="_blank" rel="noopener">scandeepfake.web.app</a></p>
+      </article>
+
+      <article class="card featured">
+        <span class="badge review">In Review — Amazon</span>
+        <h3>Sudoku Daily</h3>
+        <p>Native Android puzzle game — daily puzzles, coins, missions, combos and achievements, with Unity Ads. v1.1.3 submitted to Amazon 10 Dec 2026.</p>
+        <p class="meta">Native Android · Java · Unity Ads</p>
+      </article>
+
+      <article class="card">
+        <span class="badge progress">In Progress</span>
+        <h3>Word Find</h3>
+        <p>Unity rebuild (concept only, everything else new) of the old Word Find game — 300 fresh generated levels, hints, and Unity Ads. Final APK in build.</p>
+        <p class="meta">Unity · C# · Unity Ads</p>
       </article>
 
       <article class="card">
@@ -150,9 +189,33 @@
         <p>Free browser extension (v1.0.3, Manifest V3) that blocks banners, pop-ups, video ads and trackers — including YouTube pre-roll ads. 3,578 block rules, per-site pause, blocked counter. No account, no server, no data leaves the browser.</p>
         <p class="meta">Manifest V3 · JavaScript · declarativeNetRequest</p>
         <p class="links">
+          Firefox — Awaiting Review<br>
           Edge — In Review<br>
           <a href="https://abdulahirani.github.io/waffle/privacy-policy.html" target="_blank" rel="noopener">Privacy Policy</a>
         </p>
+      </article>
+
+      <article class="card">
+        <span class="badge completed">Completed — v1.0.0</span>
+        <h3>PlayStore ASO Toolkit</h3>
+        <p>Browser extension (v1.0.0, 10 Dec 2026) for Chrome and Firefox — keyword search on Google Play with ranked results, and a listing audit with keyword density and a 0–100 score. No login, no API key.</p>
+        <p class="meta">Manifest V3 · JavaScript · ASO</p>
+      </article>
+
+      <article class="card">
+        <span class="badge live">Live</span>
+        <h3>DealKaro / CouponNest</h3>
+        <p>Coupon deals website — discount codes and deals, with affiliate links and blog articles. Live on Cloudflare Pages.</p>
+        <p class="meta">Cloudflare Pages · HTML / JavaScript</p>
+        <p class="links"><a href="https://deals.nuvorapk.bond" target="_blank" rel="noopener">deals.nuvorapk.bond</a> · <a href="https://couponnest.bond" target="_blank" rel="noopener">couponnest.bond</a></p>
+      </article>
+
+      <article class="card">
+        <span class="badge live">Live</span>
+        <h3>GoldenWin Casino</h3>
+        <p>Telegram casino bot — 314 games, crypto-only payouts (USDT). Players deposit crypto and play; owner earns a share of net gaming revenue.</p>
+        <p class="meta">Telegram bot · Crypto · USDT</p>
+        <p class="links"><a href="https://t.me/GoldenWinCasinoBot" target="_blank" rel="noopener">@GoldenWinCasinoBot</a></p>
       </article>
 
       <article class="card">
@@ -160,13 +223,6 @@
         <h3>Paint Slide Animals</h3>
         <p>Web game with my own animal characters racing down a 1,000 m slide — built for short-video and game audiences.</p>
         <p class="meta">Web game · HTML / JavaScript</p>
-      </article>
-
-      <article class="card">
-        <span class="badge progress">In Progress</span>
-        <h3>ScanDeepFake</h3>
-        <p>Real AI deepfake detection tool — a trained detector with a fail-closed result instead of a made-up verdict.</p>
-        <p class="meta">AI detection · App</p>
       </article>
 
       <article class="card">
@@ -210,16 +266,16 @@
       </article>
 
       <article class="card">
-        <span class="badge review">In Review</span>
+        <span class="badge live">4 Books Live</span>
         <h3>KDP Children&rsquo;s Books</h3>
-        <p>Children&rsquo;s book series on Kindle Direct Publishing — Dinosaur, Trucks and Baby Animals, with more titles in progress.</p>
-        <p class="meta">KDP · Books</p>
+        <p>Children&rsquo;s books live on Kindle Direct Publishing — Dinosaur Coloring Book, Truck Coloring Book, Large Print Christmas &amp; Winter Word Search, and Winter Coloring Book for Kids Ages 4–8.</p>
+        <p class="meta">KDP · Paperback · Amazon</p>
       </article>
 
       <article class="card">
         <span class="badge progress">In Progress</span>
         <h3>Google Maps Local Guide</h3>
-        <p>Local Guide Level 7, working to Level 10 — genuine reviews, photos and listings for places in Kharian, tied to City Biz Guide articles.</p>
+        <p>Local Guide Level 7, working to Level 10 — 7,841 points, genuine reviews, photos and listings for places in Kharian, tied to City Biz Guide articles.</p>
         <p class="meta">Google Maps · Local Guide</p>
       </article>
 
@@ -237,6 +293,11 @@
       <article class="card">
         <h3>Web &amp; App Development</h3>
         <p>Websites and apps from idea to launch — Flutter apps, static and dynamic websites, and full product builds with Supabase and Cloudflare.</p>
+      </article>
+
+      <article class="card">
+        <h3>Android Games</h3>
+        <p>Puzzle and casual games in Unity and native Android — levels, coins, missions and Unity Ads, built and submitted to the Amazon Appstore.</p>
       </article>
 
       <article class="card">
@@ -273,12 +334,13 @@
     <h2>Gund Katira — Company Profile</h2>
     <p>Gund Katira is a one-person product studio from Pakistan. The same work above is our company work — every kind of project under one roof:</p>
     <ul class="company-list">
-      <li><strong>Apps</strong> — Rewarder, ScanDeepFake, NuvoraPK app</li>
-      <li><strong>Browser extensions</strong> — YouTube Bulk Unsubscribe (Firefox, Opera, Edge) · Waffle — Free Ad Blocker</li>
-      <li><strong>E-commerce</strong> — NuvoraPK store, live with COD and local payments</li>
-      <li><strong>Games</strong> — Paint Slide Animals</li>
-      <li><strong>Books</strong> — KDP children&rsquo;s book series</li>
+      <li><strong>Apps</strong> — NuvoraPK app, Rewarder, ScanDeepFake, Sudoku Daily, Word Find</li>
+      <li><strong>Browser extensions</strong> — YouTube Bulk Unsubscribe (Firefox, Opera, Edge) · Waffle — Free Ad Blocker · PlayStore ASO Toolkit</li>
+      <li><strong>E-commerce</strong> — NuvoraPK store, live with COD and local payments · DealKaro / CouponNest deals site</li>
+      <li><strong>Games</strong> — Sudoku Daily, Word Find, Paint Slide Animals</li>
+      <li><strong>Books</strong> — 4 KDP children&rsquo;s books live on Kindle</li>
       <li><strong>Blogs &amp; SEO</strong> — City Biz Guide, Experts Opinion, Best SEO Tools, Small SEO Tools, Pump and Lactation Guide</li>
+      <li><strong>Telegram</strong> — GoldenWin Casino bot (314 games, crypto payouts)</li>
     </ul>
     <p>For business enquiries: <a href="mailto:business.gundkatira@gmail.com">business.gundkatira@gmail.com</a></p>
   </div>
@@ -289,7 +351,7 @@
   <div class="wrap">
     <h2>Skills</h2>
     <div class="tags">
-      <span>Flutter</span><span>JavaScript</span><span>HTML / CSS</span><span>Supabase</span><span>Cloudflare</span><span>GitHub</span><span>SEO</span><span>Content</span>
+      <span>Flutter</span><span>Unity</span><span>Android</span><span>Java</span><span>JavaScript</span><span>HTML / CSS</span><span>Supabase</span><span>Cloudflare</span><span>GitHub</span><span>SEO</span><span>Content</span>
     </div>
     <h3 class="skills-sub">AI Skills</h3>
     <div class="tags ai-tags">
@@ -301,6 +363,7 @@
       <div class="bar-row"><span>JavaScript</span><div class="bar"><i style="--w:82%"></i></div><em>Core</em></div>
       <div class="bar-row"><span>HTML / CSS</span><div class="bar"><i style="--w:85%"></i></div><em>Core</em></div>
       <div class="bar-row"><span>Flutter</span><div class="bar"><i style="--w:76%"></i></div><em>Core</em></div>
+      <div class="bar-row"><span>Unity &amp; Android games</span><div class="bar"><i style="--w:72%"></i></div><em>Growing</em></div>
       <div class="bar-row"><span>SEO &amp; content</span><div class="bar"><i style="--w:80%"></i></div><em>Regular</em></div>
     </div>
   </div>

@@ -1,10 +1,149 @@
-/* Gund Katira portfolio — motion layer (vanilla JS, transform/opacity only).
-   Everything here is skipped when the user prefers reduced motion. */
+/* Gund Katira portfolio — 3D motion layer (vanilla JS, no dependencies).
+   - 3D particle constellation hero (canvas, real perspective projection)
+   - Scroll reveal, animated counters, 3D tilt cards, hero parallax
+   Everything is skipped / static when the user prefers reduced motion. */
 (function () {
   'use strict';
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+
+  /* ================= 3D PARTICLE FIELD (hero canvas) ================= */
+  var canvas = document.getElementById('hero-canvas');
+  var hero = document.querySelector('.hero');
+  if (canvas && hero) {
+    var ctx = canvas.getContext('2d');
+    var W = 0, H = 0, dpr = 1;
+    var particles = [];
+    var rotY = 0;                 // slow auto-rotation around the Y axis
+    var camX = 0, camY = 0;       // smoothed mouse parallax (camera offset)
+    var targetCamX = 0, targetCamY = 0;
+    var running = false, rafId = 0;
+    var isMobile = window.matchMedia('(max-width: 640px)').matches;
+    var COUNT = isMobile ? 46 : 90;
+    var DEPTH = 520;              // z range of the particle box
+    var FOCAL = 520;              // perspective focal length
+    var LINK_DIST = 110;          // 2D link distance (px, after projection)
+    var COLORS = ['45,212,191', '6,182,212', '124,92,255', '79,156,249'];
+
+    function resize() {
+      var rect = hero.getBoundingClientRect();
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      W = rect.width; H = rect.height;
+      canvas.width = Math.max(1, Math.floor(W * dpr));
+      canvas.height = Math.max(1, Math.floor(H * dpr));
+      canvas.style.width = W + 'px';
+      canvas.style.height = H + 'px';
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    }
+
+    function seed() {
+      particles = [];
+      for (var i = 0; i < COUNT; i++) {
+        particles.push({
+          x: (Math.random() - 0.5) * W * 1.15,
+          y: (Math.random() - 0.5) * H * 1.15,
+          z: (Math.random() - 0.5) * DEPTH,
+          r: 0.8 + Math.random() * 1.8,
+          c: COLORS[i % COLORS.length],
+          drift: 0.12 + Math.random() * 0.25   // individual vertical drift speed
+        });
+      }
+    }
+
+    // Rotate a point around the Y axis, then project with perspective.
+    function project(p, cos, sin) {
+      var x = p.x * cos - p.z * sin;
+      var z = p.x * sin + p.z * cos;
+      var scale = FOCAL / (FOCAL + z + DEPTH / 2);
+      return {
+        x: W / 2 + x * scale + camX * (1 - scale) * 40,
+        y: H / 2 + p.y * scale + camY * (1 - scale) * 28,
+        s: scale,
+        z: z
+      };
+    }
+
+    function drawFrame(time) {
+      ctx.clearRect(0, 0, W, H);
+      rotY += 0.0016;
+      // Ease the camera toward the mouse target.
+      camX += (targetCamX - camX) * 0.04;
+      camY += (targetCamY - camY) * 0.04;
+      var cos = Math.cos(rotY), sin = Math.sin(rotY);
+      var pts = [];
+      for (var i = 0; i < particles.length; i++) {
+        var p = particles[i];
+        p.y += Math.sin(time * 0.0004 + i) * 0.02 * p.drift; // gentle bob
+        var pr = project(p, cos, sin);
+        pts.push(pr);
+        var alpha = 0.25 + pr.s * 0.6;
+        ctx.beginPath();
+        ctx.arc(pr.x, pr.y, Math.max(0.4, p.r * pr.s), 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(' + p.c + ',' + alpha.toFixed(2) + ')';
+        ctx.fill();
+      }
+      // Links between projected neighbours (cheap O(n^2) at n<=90).
+      for (var a = 0; a < pts.length; a++) {
+        for (var b = a + 1; b < pts.length; b++) {
+          var dx = pts[a].x - pts[b].x, dy = pts[a].y - pts[b].y;
+          var d2 = dx * dx + dy * dy;
+          if (d2 < LINK_DIST * LINK_DIST) {
+            var t = 1 - Math.sqrt(d2) / LINK_DIST;
+            ctx.beginPath();
+            ctx.moveTo(pts[a].x, pts[a].y);
+            ctx.lineTo(pts[b].x, pts[b].y);
+            ctx.strokeStyle = 'rgba(45,212,191,' + (t * 0.16).toFixed(3) + ')';
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    function loop(time) {
+      if (!running) return;
+      drawFrame(time);
+      rafId = requestAnimationFrame(loop);
+    }
+
+    function start() {
+      if (running || reduced) return;
+      running = true;
+      rafId = requestAnimationFrame(loop);
+    }
+    function stop() {
+      running = false;
+      if (rafId) cancelAnimationFrame(rafId);
+      rafId = 0;
+    }
+
+    resize();
+    seed();
+    if (reduced) {
+      // One static frame: the 3D field is still visible, just not animated.
+      drawFrame(0);
+    } else {
+      start();
+      // Pause when the hero scrolls out of view or the tab is hidden.
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) { if (e.isIntersecting) start(); else stop(); });
+        }, { threshold: 0 }).observe(hero);
+      }
+      document.addEventListener('visibilitychange', function () {
+        if (document.hidden) stop(); else start();
+      });
+      window.addEventListener('resize', function () { resize(); seed(); });
+      // Mouse parallax: moving the pointer shifts the camera.
+      hero.addEventListener('mousemove', function (e) {
+        var r = hero.getBoundingClientRect();
+        targetCamX = (e.clientX - r.left) / r.width - 0.5;
+        targetCamY = (e.clientY - r.top) / r.height - 0.5;
+      });
+      hero.addEventListener('mouseleave', function () { targetCamX = 0; targetCamY = 0; });
+    }
+  }
 
   /* ---------- Scroll reveal (sections fade + rise, staggered cards) ---------- */
   var revealEls = document.querySelectorAll('.reveal');
@@ -77,7 +216,6 @@
      Per-orb transforms are left to their CSS float animations, which own
      those elements' transform; here we move the scene layer and the
      content as a whole, so nothing fights the animations. */
-  var hero = document.querySelector('.hero');
   var scene = document.querySelector('.hero-scene');
   var content = document.querySelector('.hero-content');
   if (!hero || !scene || !content) return;
