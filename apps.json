@@ -28,7 +28,7 @@
       },
       "amazon_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
       "category": "Shopping",
-      "description": "Buy kids toys online in Pakistan — 11,900+ toys with Cash on Delivery.",
+      "description": "Buy kids toys online in Pakistan \u2014 11,900+ toys with Cash on Delivery.",
       "id": "nuvorapk",
       "name": "NuvoraPK",
       "status": "live",
@@ -95,16 +95,16 @@
     },
     {
       "ads": {
-        "enabled": true,
         "banner": true,
+        "enabled": true,
         "interstitial": true,
-        "rewarded": true,
-        "mrec": true
+        "mrec": true,
+        "rewarded": true
       },
       "amazon_url": "",
       "backend_url": "https://askkaro.earnova.workers.dev",
       "category": "Productivity",
-      "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
+      "description": "Free AI chatbot in Urdu and English. Ask anything \u2014 a generous 150 free messages a day, streaming replies, no sign-up.",
       "id": "askkaro",
       "latest_version": "1.0.9",
       "name": "AskKaro",
@@ -116,6 +116,28 @@
       "title": "AskKaro: AI Chatbot & Ask AI",
       "update_url": "https://abdulahirani.github.io/apps.html",
       "version": "1.0.9",
+      "website_url": ""
+    },
+    {
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true
+      },
+      "amazon_url": "",
+      "category": "Entertainment",
+      "description": "Complete simple tasks, spin the wheel and earn points.",
+      "id": "rewarder",
+      "latest_version": "1.0.1",
+      "name": "Rewarder",
+      "package": "com.gundkatira.rewarder",
+      "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
+      "status": "in_progress",
+      "support_email": "business.gundkatira@gmail.com",
+      "tagline": "Tasks & Rewards",
+      "update_url": "https://abdulahirani.github.io/apps.html",
+      "version": "1.0.1",
       "website_url": ""
     }
   ],
