@@ -106,7 +106,7 @@
       "category": "Productivity",
       "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
       "id": "askkaro",
-      "latest_version": "1.0.6",
+      "latest_version": "1.0.7",
       "name": "AskKaro",
       "package": "com.gundkatira.askkaro",
       "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
@@ -115,7 +115,7 @@
       "tagline": "AI Chatbot & Ask AI",
       "title": "AskKaro: AI Chatbot & Ask AI",
       "update_url": "https://abdulahirani.github.io/apps.html",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "website_url": ""
     }
   ],
