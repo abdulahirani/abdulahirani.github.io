@@ -1,146 +1,149 @@
 {
   "apps": [
     {
-      "ads": {
-        "banner": false,
-        "enabled": false,
-        "interstitial": false,
-        "rewarded": false
-      },
-      "amazon_url": "",
-      "category": "Games",
-      "description": "Tap arrows out in the right order and reveal the picture. Thousands of puzzles, offline, free.",
-      "id": "arrowgleam",
-      "name": "Arrow Gleam",
-      "privacy_url": "https://abdulahirani.github.io/arrowgleam/privacy-policy.html",
-      "status": "in_progress",
-      "support_email": "business.gundkatira@gmail.com",
-      "tagline": "Arrow Puzzle Game",
-      "version": "1.0",
-      "website_url": ""
-    },
-    {
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true
-      },
-      "amazon_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
-      "category": "Shopping",
-      "description": "Buy kids toys online in Pakistan \u2014 11,900+ toys with Cash on Delivery.",
       "id": "nuvorapk",
       "name": "NuvoraPK",
       "status": "live",
       "tagline": "Pakistan's Favourite Toy Store",
+      "description": "Buy kids toys online in Pakistan — 11,900+ toys with Cash on Delivery.",
+      "amazon_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
+      "website_url": "https://nuvorapk.bond",
+      "category": "Shopping",
       "version": "1.3.5",
-      "website_url": "https://nuvorapk.bond"
-    },
-    {
       "ads": {
         "banner": true,
         "enabled": true,
         "interstitial": true,
         "rewarded": true
-      },
-      "amazon_url": "",
-      "category": "Tools",
-      "description": "Check any photo or video with a real AI deepfake detector. 5 free scans a day.",
-      "id": "scandeepfake",
-      "name": "ScanDeepFake",
-      "status": "in_review",
-      "tagline": "AI Deepfake Detector",
-      "version": "1.5.1",
-      "website_url": "https://scandeepfake.web.app"
+      }
     },
     {
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true
-      },
-      "amazon_url": "",
-      "category": "Games",
-      "description": "A fresh Sudoku puzzle every day in a glowing neon style. Free, offline, no account.",
       "id": "sudoku",
       "name": "Sudoku Daily",
-      "status": "in_review",
+      "status": "live",
       "tagline": "Neon Puzzle Game",
+      "description": "A fresh Sudoku puzzle every day in a glowing neon style. Free, offline, no account.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Games",
       "version": "1.1.3",
-      "website_url": ""
-    },
-    {
       "ads": {
         "banner": true,
         "enabled": true,
         "interstitial": true,
         "rewarded": true
-      },
-      "amazon_url": "",
-      "category": "Games",
-      "description": "Find hidden words in a grid. 300 levels, hints, and daily puzzles.",
-      "iap": {
-        "hints": true,
-        "no_ads": true
-      },
-      "id": "wordfind",
-      "latest_version": "2.0.1",
-      "name": "Word Find",
-      "status": "in_progress",
-      "tagline": "Word Puzzle Game",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "version": "2.0.1",
-      "website_url": ""
+      }
     },
     {
+      "id": "askkaro",
+      "name": "AskKaro",
+      "status": "in_review",
+      "tagline": "AI Chatbot & Ask AI",
+      "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Productivity",
+      "package": "com.gundkatira.askkaro",
+      "version": "1.0.9",
+      "latest_version": "1.0.9",
+      "title": "AskKaro: AI Chatbot & Ask AI",
+      "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
+      "support_email": "business.gundkatira@gmail.com",
+      "update_url": "https://abdulahirani.github.io/apps.html",
+      "backend_url": "https://askkaro.earnova.workers.dev",
       "ads": {
         "banner": true,
         "enabled": true,
         "interstitial": true,
         "mrec": true,
         "rewarded": true
-      },
-      "amazon_url": "",
-      "backend_url": "https://askkaro.earnova.workers.dev",
-      "category": "Productivity",
-      "description": "Free AI chatbot in Urdu and English. Ask anything \u2014 a generous 150 free messages a day, streaming replies, no sign-up.",
-      "id": "askkaro",
-      "latest_version": "1.0.9",
-      "name": "AskKaro",
-      "package": "com.gundkatira.askkaro",
-      "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
-      "status": "in_progress",
-      "support_email": "business.gundkatira@gmail.com",
-      "tagline": "AI Chatbot & Ask AI",
-      "title": "AskKaro: AI Chatbot & Ask AI",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "version": "1.0.9",
-      "website_url": ""
+      }
     },
     {
+      "id": "wordfind",
+      "name": "Word Find",
+      "status": "in_review",
+      "tagline": "Word Puzzle Game",
+      "description": "Find hidden words in a grid. 1,000 levels, hints, and daily puzzles.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Games",
+      "version": "2.1.0",
+      "latest_version": "2.1.0",
+      "update_url": "https://abdulahirani.github.io/apps.html",
+      "iap": {
+        "hints": true,
+        "no_ads": true
+      },
       "ads": {
         "banner": true,
         "enabled": true,
         "interstitial": true,
         "rewarded": true
-      },
+      }
+    },
+    {
+      "id": "scandeepfake",
+      "name": "ScanDeepFake",
+      "status": "in_review",
+      "tagline": "AI Deepfake Detector",
+      "description": "Check any photo or video with a real AI deepfake detector. 5 free scans a day.",
       "amazon_url": "",
-      "category": "Entertainment",
-      "description": "Complete simple tasks, spin the wheel and earn points.",
+      "website_url": "https://scandeepfake.web.app",
+      "category": "Tools",
+      "version": "1.5.2",
+      "latest_version": "1.5.2",
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true
+      }
+    },
+    {
       "id": "rewarder",
-      "latest_version": "1.0.1",
       "name": "Rewarder",
-      "package": "com.gundkatira.rewarder",
-      "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
       "status": "in_progress",
-      "support_email": "business.gundkatira@gmail.com",
       "tagline": "Tasks & Rewards",
+      "description": "Complete simple tasks, spin the wheel and earn points.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Entertainment",
+      "package": "com.gundkatira.rewarder",
+      "version": "1.0.4",
+      "latest_version": "1.0.4",
+      "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
+      "support_email": "business.gundkatira@gmail.com",
       "update_url": "https://abdulahirani.github.io/apps.html",
-      "version": "1.0.1",
-      "website_url": ""
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true
+      }
+    },
+    {
+      "id": "pixeleffects",
+      "name": "Pixel Effects",
+      "status": "in_progress",
+      "tagline": "Photo Editor & Filters",
+      "description": "Photo editor with 28 filters, 35 pixel effects, stickers, text, frames and beauty tools.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Photography",
+      "package": "com.gundkatira.pixeleffects",
+      "version": "1.1.0",
+      "latest_version": "1.1.0",
+      "support_email": "business.gundkatira@gmail.com",
+      "update_url": "https://abdulahirani.github.io/apps.html",
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true
+      }
     }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "version": 2
 }

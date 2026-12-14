@@ -448,6 +448,9 @@ nav a.active { color: var(--text); font-weight: 700; }
 .app-icon.scandf { background: linear-gradient(135deg, #7c5cff, #4f9cf9); }
 .app-icon.sudoku { background: linear-gradient(135deg, #ff2e93, #a855f7); }
 .app-icon.wordfind { background: linear-gradient(135deg, #f97316, #e8a13a); }
+.app-icon.askkaro { background: linear-gradient(135deg, #0ea5e9, #22c55e); }
+.app-icon.rewarder { background: linear-gradient(135deg, #eab308, #f97316); }
+.app-icon.pixel { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
 .app-card .badge { margin-top: 16px; }
 .store-note { color: var(--muted); font-size: 0.95rem; margin-top: 28px; }
 
