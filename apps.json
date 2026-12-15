@@ -159,7 +159,7 @@
       "name": "Rewarder",
       "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
+      "click_url": "https://drive.google.com/uc?export=download&id=19XkbxQ1kJrnyNVWlRu1iX32OA2rxBI7M",
       "enabled": true,
       "weight": 2,
       "recommended": true
@@ -178,7 +178,7 @@
       "name": "Word Find",
       "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
+      "click_url": "https://drive.google.com/uc?export=download&id=1XYDFeOwlr96Nz9W5fhy9lOC-Go2G1L4P",
       "enabled": true,
       "weight": 1
     },
@@ -187,7 +187,7 @@
       "name": "AskKaro",
       "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
+      "click_url": "https://drive.google.com/uc?export=download&id=1HGHmjpnNpFJzZK7iJmX25K_G3jVrIVEz",
       "enabled": true,
       "weight": 1
     },
@@ -196,7 +196,7 @@
       "name": "Pixel Effects",
       "banner_url": "https://abdulahirani.github.io/house-ads/pixeleffects-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/pixeleffects-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
+      "click_url": "https://drive.google.com/uc?export=download&id=1EDanPlYkERBt4-JvilOsjqstwWGwWNQH",
       "enabled": true,
       "weight": 1
     },
@@ -205,7 +205,7 @@
       "name": "ScanDeepFake",
       "banner_url": "https://abdulahirani.github.io/house-ads/scandeepfake-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
+      "click_url": "https://drive.google.com/uc?export=download&id=1VpGobdsiRGFghGZDbY1yu9XuAQavlzkl",
       "enabled": true,
       "weight": 1
     },
