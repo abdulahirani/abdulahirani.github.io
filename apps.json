@@ -152,15 +152,26 @@
     }
   ],
   "updated": "2026-12-15",
-  "version": 3,
+  "version": 4,
   "house_ads": [
+    {
+      "id": "rewarder",
+      "name": "Rewarder",
+      "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
+      "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
+      "click_url": "https://abdulahirani.github.io/apps.html",
+      "enabled": true,
+      "weight": 2,
+      "recommended": true
+    },
     {
       "id": "sudoku",
       "name": "Sudoku Daily",
       "banner_url": "https://abdulahirani.github.io/house-ads/sudoku-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/sudoku-interstitial.webp",
       "click_url": "https://www.amazon.com/dp/B0HVL1G67N",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     },
     {
       "id": "wordfind",
@@ -168,7 +179,8 @@
       "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
       "click_url": "https://abdulahirani.github.io/apps.html",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     },
     {
       "id": "askkaro",
@@ -176,7 +188,8 @@
       "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
       "click_url": "https://abdulahirani.github.io/apps.html",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     },
     {
       "id": "pixeleffects",
@@ -184,7 +197,8 @@
       "banner_url": "https://abdulahirani.github.io/house-ads/pixeleffects-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/pixeleffects-interstitial.webp",
       "click_url": "https://abdulahirani.github.io/apps.html",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     },
     {
       "id": "scandeepfake",
@@ -192,15 +206,8 @@
       "banner_url": "https://abdulahirani.github.io/house-ads/scandeepfake-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
       "click_url": "https://abdulahirani.github.io/apps.html",
-      "enabled": true
-    },
-    {
-      "id": "rewarder",
-      "name": "Rewarder",
-      "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
-      "click_url": "https://abdulahirani.github.io/apps.html",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     },
     {
       "id": "nuvorapk",
@@ -208,7 +215,8 @@
       "banner_url": "https://abdulahirani.github.io/house-ads/nuvorapk-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/nuvorapk-interstitial.webp",
       "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
-      "enabled": true
+      "enabled": true,
+      "weight": 1
     }
   ]
 }
