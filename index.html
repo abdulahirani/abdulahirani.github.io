@@ -13,7 +13,7 @@
 <meta name="description" content="Gund Katira is a developer and digital product creator building AI applications, Android games, browser extensions, e-commerce platforms and digital products.">
 <meta property="og:title" content="Gund Katira — Developer & Creator">
 <meta property="og:description" content="AI-assisted developer from Pakistan. Apps, browser extensions, e-commerce stores, games and books — real products, shipped.">
-<link rel="stylesheet" href="style.css?v=20261216b">
+<link rel="stylesheet" href="style.css?v=20261216c">
 </head>
 <body>
 
@@ -89,7 +89,7 @@
     <div class="about-text">
       <h2>About</h2>
       <p>I am <strong>Gund Katira (Muhammad Naeem)</strong>, a developer and creator building owned products from Pakistan — apps, browser extensions, e-commerce, games, books and content. My focus is on products I own end to end, with real payment rails that work from Pakistan, instead of platforms that promise to pay and never do.</p>
-      <p>I have been building and learning online since 2008. Today my work spans a live e-commerce store, AI apps in review on Amazon, a reward app, browser extensions on Firefox, Opera and Edge, Android games in Unity, a coupon deals site, children&rsquo;s books on Kindle, and local SEO blogs for my city, Kharian.</p>
+      <p>I have been building and learning online since 2008. Today my work spans a live e-commerce store, AI apps in review on Amazon, a reward app, browser extensions live on Firefox and Edge, Android games in Unity, a coupon deals site, children&rsquo;s books on Kindle, and local SEO blogs for my city, Kharian.</p>
     </div>
   </div>
 </section>
@@ -158,6 +158,7 @@
 
       <article class="card featured" data-cat="apps websites">
         <span class="badge live">Live</span>
+        <img class="project-shot" src="assets/projects/nuvorapk.webp" alt="NuvoraPK store feature graphic" loading="lazy" width="800" height="391">
         <h3>NuvoraPK</h3>
         <p>E-commerce store rebuild (Toy Company) — rebuilt from scratch to cut maintenance cost and take full development and management in-house. Live store with COD, JazzCash / Easypaisa and bank transfer.</p>
         <p class="meta">Supabase · Cloudflare · GitHub</p>
@@ -167,6 +168,7 @@
 
       <article class="card featured" data-cat="ai apps">
         <span class="badge review">In Review — Amazon</span>
+        <img class="project-shot" src="assets/projects/scandeepfake.webp" alt="ScanDeepFake feature graphic" loading="lazy" width="800" height="391">
         <h3>ScanDeepFake</h3>
         <p>Real AI deepfake detection app — a trained detector with a fail-closed result instead of a made-up verdict, and a server-side daily scan quota. v1.5.4 submitted to Amazon 13 Dec 2026.</p>
         <p class="meta">AI detection · Unity Ads · Android</p>
@@ -175,6 +177,7 @@
 
       <article class="card featured" data-cat="games apps">
         <span class="badge live">Live on Amazon</span>
+        <img class="project-shot" src="assets/projects/sudoku.webp" alt="Sudoku Daily feature graphic" loading="lazy" width="800" height="391">
         <h3>Sudoku Daily</h3>
         <p>Native Android puzzle game — daily puzzles, coins, missions, combos and achievements, with Unity Ads. v1.2.7 live on the Amazon Appstore.</p>
         <p class="meta">Native Android · Java · Unity Ads</p>
@@ -224,8 +227,9 @@
         <p class="card-status">Edge — Live</p>
       </article>
 
-      <article class="card" data-cat="extensions">
-        <span class="badge live">Live on Firefox</span>
+      <article class="card featured" data-cat="extensions">
+        <span class="badge live">Live on Firefox &amp; Edge</span>
+        <img class="project-shot" src="assets/projects/waffle.webp" alt="Waffle Free Ad Blocker" loading="lazy" width="800" height="500">
         <h3>Waffle — Free Ad Blocker</h3>
         <p>Free browser extension (v1.0.3, Manifest V3) that blocks banners, pop-ups, video ads and trackers — including YouTube pre-roll ads. 3,578 block rules, per-site pause, blocked counter. No account, no server, no data leaves the browser.</p>
         <p class="meta">Manifest V3 · JavaScript · declarativeNetRequest</p>
@@ -254,13 +258,6 @@
         </div>
       </article>
 
-      <article class="card" data-cat="digital">
-        <span class="badge live">Live</span>
-        <h3>GoldenWin Casino</h3>
-        <p>Telegram casino bot — 314 games, crypto-only payouts (USDT). Players deposit crypto and play; owner earns a share of net gaming revenue.</p>
-        <p class="meta">Telegram bot · Crypto · USDT</p>
-        <div class="card-actions"><a class="card-btn" href="https://t.me/GoldenWinCasinoBot" target="_blank" rel="noopener">Open Bot →</a></div>
-      </article>
 
       <article class="card" data-cat="games websites">
         <span class="badge completed">Completed</span>
@@ -342,6 +339,24 @@
   </div>
 </section>
 
+
+<!-- OTHER VENTURES -->
+<section id="ventures" class="section alt reveal">
+  <div class="wrap">
+    <h2>Other Ventures</h2>
+    <p class="section-intro">Experimental and side ventures, kept separate from the main product showcase.</p>
+    <div class="grid">
+      <article class="card" data-cat="digital">
+        <span class="badge live">Live</span>
+        <h3>GoldenWin Casino</h3>
+        <p>Telegram casino bot — 314 games, crypto-only payouts (USDT). Players deposit crypto and play; owner earns a share of net gaming revenue.</p>
+        <p class="meta">Telegram bot · Crypto · USDT</p>
+        <div class="card-actions"><a class="card-btn" href="https://t.me/GoldenWinCasinoBot" target="_blank" rel="noopener">Open Bot →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- SERVICES / WHAT I CAN DO FOR YOUR COMPANY -->
 <section id="services" class="section reveal">
   <div class="wrap">
@@ -390,17 +405,8 @@
 <!-- COMPANY PROFILE -->
 <section id="company" class="section alt reveal">
   <div class="wrap">
-    <h2>Gund Katira — Company Profile</h2>
-    <p>Gund Katira is a one-person product studio from Pakistan. The same work above is our company work — every kind of project under one roof:</p>
-    <ul class="company-list">
-      <li><strong>Apps</strong> — NuvoraPK app, AskKaro, Rewarder, Pixel Effects, ScanDeepFake, Sudoku Daily, Word Find</li>
-      <li><strong>Browser extensions</strong> — YouTube Bulk Unsubscribe (Firefox, Opera, Edge) · Waffle — Free Ad Blocker (Firefox, Edge) · PlayStore ASO Toolkit</li>
-      <li><strong>E-commerce</strong> — NuvoraPK store, live with COD and local payments · DealKaro / CouponNest deals site</li>
-      <li><strong>Games</strong> — Sudoku Daily, Word Find, Paint Slide Animals</li>
-      <li><strong>Books</strong> — 4 KDP children&rsquo;s books live, 2 in review</li>
-      <li><strong>Blogs &amp; SEO</strong> — City Biz Guide, Experts Opinion, Best SEO Tools, Small SEO Tools, Pump and Lactation Guide</li>
-      <li><strong>Telegram</strong> — GoldenWin Casino bot (314 games, crypto payouts)</li>
-    </ul>
+    <h2>Company Profile</h2>
+    <p><strong>Gund Katira</strong> is a one-person product studio from Pakistan, run by Muhammad Naeem. We build and publish our own apps, games, browser extensions, e-commerce stores, books and content sites — the projects above are the studio&rsquo;s work, so they are not listed again here.</p>
     <p>For business enquiries: <a href="mailto:business.gundkatira@gmail.com">business.gundkatira@gmail.com</a></p>
   </div>
 </section>
@@ -409,21 +415,12 @@
 <section id="skills" class="section reveal">
   <div class="wrap">
     <h2>Skills</h2>
-    <div class="tags">
-      <span>Flutter</span><span>Unity</span><span>Android</span><span>Java</span><span>JavaScript</span><span>HTML / CSS</span><span>Supabase</span><span>Cloudflare</span><span>GitHub</span><span>SEO</span><span>Content</span>
-    </div>
-    <h3 class="skills-sub">AI Skills</h3>
-    <div class="tags ai-tags">
-      <span>Prompt Engineering</span><span>AI-Assisted Development</span><span>AI Image / Video Generation</span><span>AI Content Workflows</span><span>AI Detection</span>
-    </div>
-    <h3 class="skills-sub">Focus</h3>
-    <div class="bars">
-      <div class="bar-row"><span>AI-assisted development</span><div class="bar"><i style="--w:88%"></i></div><em>Daily use</em></div>
-      <div class="bar-row"><span>JavaScript</span><div class="bar"><i style="--w:82%"></i></div><em>Core</em></div>
-      <div class="bar-row"><span>HTML / CSS</span><div class="bar"><i style="--w:85%"></i></div><em>Core</em></div>
-      <div class="bar-row"><span>Flutter</span><div class="bar"><i style="--w:76%"></i></div><em>Core</em></div>
-      <div class="bar-row"><span>Unity &amp; Android games</span><div class="bar"><i style="--w:72%"></i></div><em>Growing</em></div>
-      <div class="bar-row"><span>SEO &amp; content</span><div class="bar"><i style="--w:80%"></i></div><em>Regular</em></div>
+    <p class="section-intro">Grouped by the work above — every skill here is backed by a shipped project on this page.</p>
+    <div class="grid skills-grid">
+      <article class="card"><h3>AI &amp; Automation</h3><div class="tags"><span>Prompt Engineering</span><span>AI-Assisted Development</span><span>AI Image / Video</span><span>AI Detection</span></div></article>
+      <article class="card"><h3>Mobile Apps &amp; Games</h3><div class="tags"><span>Flutter</span><span>Android</span><span>Java</span><span>Unity</span><span>Unity Ads</span></div></article>
+      <article class="card"><h3>Web &amp; Extensions</h3><div class="tags"><span>JavaScript</span><span>HTML / CSS</span><span>Manifest V3</span><span>Supabase</span><span>Cloudflare</span><span>GitHub</span></div></article>
+      <article class="card"><h3>Publishing &amp; SEO</h3><div class="tags"><span>KDP</span><span>SEO</span><span>Content</span><span>Local Guides</span></div></article>
     </div>
   </div>
 </section>

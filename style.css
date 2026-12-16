@@ -518,3 +518,8 @@ nav a.active { color: var(--text); font-weight: 700; }
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:760px){.nav-toggle{display:block}#main-nav{display:none;position:absolute;top:60px;left:0;right:0;background:var(--bg-alt);flex-direction:column;padding:14px 20px;border-bottom:1px solid var(--border)}#main-nav.open{display:flex}#main-nav a{margin:8px 0}.hero h1{font-size:2.6rem}}
 @media(prefers-reduced-motion:reduce){.avail-dot{animation:none}.card{transition:none}}
+
+/* Featured project screenshots + categorized skills */
+.project-shot { display:block; width:100%; height:auto; aspect-ratio:800/391; object-fit:cover; border-radius:12px; border:1px solid var(--border); margin:12px 0 4px; }
+.skills-grid .card h3 { margin-top:0; }
+.skills-grid .tags span { font-size:.88rem; padding:6px 12px; }
