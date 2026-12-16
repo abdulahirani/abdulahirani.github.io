@@ -76,6 +76,18 @@ nav a:hover { color: var(--text); text-decoration: none; }
 }
 .hero-scene { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
 .hero-content { position: relative; z-index: 2; transform-style: preserve-3d; animation: heroIn .9s cubic-bezier(.22, .61, .36, 1) backwards; }
+/* Hero: text left, photo right beside the name/headline (desktop);
+   stacks with the photo on top on mobile. */
+.hero-layout {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center; gap: 48px;
+}
+.hero-text { min-width: 0; }
+.hero-photo { justify-self: end; }
+@media (max-width: 860px) {
+  .hero-layout { grid-template-columns: 1fr; gap: 28px; }
+  .hero-photo { order: -1; justify-self: center; }
+}
 /* NB: `backwards` (not `both`) so the load-in animation does not keep
    overriding the JS hero-parallax transform after it finishes. */
 @keyframes heroIn {
@@ -222,11 +234,14 @@ nav a:hover { color: var(--text); text-decoration: none; }
 
 /* ---------- Profile photo (hero) — circular, like a standard portfolio profile picture ---------- */
 .profile-photo {
-  display: block; margin: 0 auto 22px;
-  width: 200px; height: 200px; object-fit: cover; object-position: center 15%;
+  display: block;
+  width: 320px; height: 320px; max-width: 100%; object-fit: cover; object-position: center 15%;
   border-radius: 50%;
   border: 3px solid rgba(45, 212, 191, 0.65);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 0 6px rgba(45, 212, 191, 0.1);
+}
+@media (max-width: 860px) {
+  .profile-photo { width: 200px; height: 200px; }
 }
 
 /* ---------- About (photo + bio) ---------- */
