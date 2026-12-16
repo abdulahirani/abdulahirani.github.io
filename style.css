@@ -580,10 +580,10 @@ nav a.active { color: var(--text); font-weight: 700; }
 }
 
 /* ---------- Photo orbit effect ---------- */
-.hero-photo { animation: photoFloat 6s ease-in-out infinite alternate; }
+.hero-photo { animation: photoFloat 4s ease-in-out infinite alternate; }
 @keyframes photoFloat {
-  from { transform: translateY(-7px); }
-  to   { transform: translateY(9px); }
+  from { transform: translateY(-12px); }
+  to   { transform: translateY(14px); }
 }
 .photo-stage {
   position: relative; width: 320px; height: 320px; max-width: 82vw; aspect-ratio: 1;
@@ -600,9 +600,9 @@ nav a.active { color: var(--text); font-weight: 700; }
 /* Pulsing halo behind the photo */
 .photo-glow {
   position: absolute; inset: -12%; z-index: 0; border-radius: 50%;
-  background: radial-gradient(circle, rgba(20, 184, 166, .42), rgba(124, 92, 255, .20) 55%, transparent 72%);
+  background: radial-gradient(circle, rgba(20, 184, 166, .65), rgba(124, 92, 255, .35) 55%, transparent 72%);
   filter: blur(26px);
-  animation: glowPulse 4.5s ease-in-out infinite alternate;
+  animation: glowPulse 3s ease-in-out infinite alternate;
 }
 @keyframes glowPulse {
   from { opacity: .55; transform: scale(.94); }
@@ -614,18 +614,18 @@ nav a.active { color: var(--text); font-weight: 700; }
   background: conic-gradient(from 0deg, transparent 0 18%, rgba(45, 212, 191, .95) 32%, rgba(6, 182, 212, .95) 44%, transparent 58% 78%, rgba(124, 92, 255, .9) 90%, transparent 100%);
   -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #fff calc(100% - 3px));
   mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #fff calc(100% - 3px));
-  animation: ringSpin 9s linear infinite;
+  animation: ringSpin 6s linear infinite;
   pointer-events: none;
 }
 @keyframes ringSpin { to { transform: rotate(360deg); } }
 /* Tilted elliptical orbits with glowing satellites (atom style) */
 .orbit {
   position: absolute; z-index: 4; border-radius: 50%; pointer-events: none;
-  border: 1.5px solid rgba(45, 212, 191, .45);
+  border: 2.5px solid rgba(45, 212, 191, .85);
 }
-.orbit-a { inset: -26px; animation: orbitA 11s linear infinite; }
-.orbit-b { inset: -26px; border-color: rgba(124, 92, 255, .5); animation: orbitB 15s linear infinite reverse; }
-.orbit-c { inset: -14px; border-style: dashed; border-color: rgba(79, 156, 249, .4); animation: orbitC 22s linear infinite; }
+.orbit-a { inset: -30px; animation: orbitA 7s linear infinite; }
+.orbit-b { inset: -30px; border-color: rgba(124, 92, 255, .85); animation: orbitB 10s linear infinite reverse; }
+.orbit-c { inset: -16px; border-style: dashed; border-color: rgba(79, 156, 249, .8); animation: orbitC 16s linear infinite; }
 @keyframes orbitA {
   from { transform: rotate(-16deg) scaleY(.42) rotate(0deg); }
   to   { transform: rotate(-16deg) scaleY(.42) rotate(360deg); }
@@ -639,9 +639,9 @@ nav a.active { color: var(--text); font-weight: 700; }
   to   { transform: rotate(58deg) scaleY(.55) rotate(360deg); }
 }
 .orbit .sat {
-  position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px;
+  position: absolute; top: -5px; left: 50%; width: 15px; height: 15px; margin-left: -7px;
   border-radius: 50%; background: var(--accent);
-  box-shadow: 0 0 14px 3px rgba(45, 212, 191, .85);
+  box-shadow: 0 0 22px 6px rgba(45, 212, 191, .95);
 }
 .orbit .sat-b { background: #a78bfa; box-shadow: 0 0 14px 3px rgba(124, 92, 255, .85); }
 .orbit .sat-c { width: 7px; height: 7px; background: var(--blue); box-shadow: 0 0 11px 2px rgba(79, 156, 249, .85); }

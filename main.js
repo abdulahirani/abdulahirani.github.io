@@ -20,7 +20,7 @@
     var targetCamX = 0, targetCamY = 0;
     var running = false, rafId = 0;
     var isMobile = window.matchMedia('(max-width: 640px)').matches;
-    var COUNT = isMobile ? 60 : 120;
+    var COUNT = isMobile ? 80 : 170;
     var DEPTH = 520;              // z range of the particle box
     var FOCAL = 520;              // perspective focal length
     var LINK_DIST = 110;          // 2D link distance (px, after projection)
@@ -44,7 +44,7 @@
           x: (Math.random() - 0.5) * W * 1.15,
           y: (Math.random() - 0.5) * H * 1.15,
           z: (Math.random() - 0.5) * DEPTH,
-          r: 1.1 + Math.random() * 2.4,
+          r: 1.8 + Math.random() * 3.2,
           c: COLORS[i % COLORS.length],
           drift: 0.12 + Math.random() * 0.25   // individual vertical drift speed
         });
@@ -66,7 +66,7 @@
 
     function drawFrame(time) {
       ctx.clearRect(0, 0, W, H);
-      rotY += 0.0026;
+      rotY += 0.0045;
       // Ease the camera toward the mouse target.
       camX += (targetCamX - camX) * 0.04;
       camY += (targetCamY - camY) * 0.04;
@@ -93,7 +93,7 @@
             ctx.beginPath();
             ctx.moveTo(pts[a].x, pts[a].y);
             ctx.lineTo(pts[b].x, pts[b].y);
-            ctx.strokeStyle = 'rgba(45,212,191,' + (t * 0.30).toFixed(3) + ')';
+            ctx.strokeStyle = 'rgba(45,212,191,' + (t * 0.55).toFixed(3) + ')';
             ctx.lineWidth = 1;
             ctx.stroke();
           }
