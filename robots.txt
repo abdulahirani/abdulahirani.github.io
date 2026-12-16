@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abdulahirani.github.io/sitemap.xml

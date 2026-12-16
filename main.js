@@ -421,3 +421,27 @@
     content.style.transform = '';
   });
 })();
+
+/* Redesign: filters, mobile nav, contact mailto, GSAP reveal */
+(function(){
+ var btns=document.querySelectorAll('.filter-btn');
+ btns.forEach(function(b){b.addEventListener('click',function(){
+  btns.forEach(function(x){x.classList.remove('active')});b.classList.add('active');
+  var f=b.dataset.filter;
+  document.querySelectorAll('#projects .card[data-cat]').forEach(function(c){
+   c.classList.toggle('hidden-by-filter', f!=='all' && c.dataset.cat.split(' ').indexOf(f)===-1);
+  });
+ });});
+ var tog=document.querySelector('.nav-toggle'),nav=document.getElementById('main-nav');
+ if(tog&&nav)tog.addEventListener('click',function(){var o=nav.classList.toggle('open');tog.setAttribute('aria-expanded',o)});
+ var form=document.getElementById('contact-form');
+ if(form)form.addEventListener('submit',function(e){e.preventDefault();
+  var d=new FormData(form);
+  location.href='mailto:business.gundkatira@gmail.com?subject='+encodeURIComponent(d.get('subject'))+'&body='+encodeURIComponent(d.get('name')+' ('+d.get('email')+')\n\n'+d.get('message'));
+  document.getElementById('form-note').textContent='Opening your email app…';
+ });
+ if(window.gsap&&window.ScrollTrigger&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.utils.toArray('.section h2').forEach(function(h){gsap.from(h,{y:24,opacity:0,duration:.7,scrollTrigger:{trigger:h,start:'top 88%'}})});
+ }
+})();
