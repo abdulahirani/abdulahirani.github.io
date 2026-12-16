@@ -523,3 +523,10 @@ nav a.active { color: var(--text); font-weight: 700; }
 .project-shot { display:block; width:100%; height:auto; aspect-ratio:800/391; object-fit:cover; border-radius:12px; border:1px solid var(--border); margin:12px 0 4px; }
 .skills-grid .card h3 { margin-top:0; }
 .skills-grid .tags span { font-size:.88rem; padding:6px 12px; }
+
+/* Merged hire/contact: left info, right form */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-info p{max-width:520px}
+.contact-grid .contact-form{max-width:none;margin:0}
+.contact-grid .share-block{margin-top:28px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:28px}}
