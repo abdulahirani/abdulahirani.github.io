@@ -20,7 +20,7 @@
     var targetCamX = 0, targetCamY = 0;
     var running = false, rafId = 0;
     var isMobile = window.matchMedia('(max-width: 640px)').matches;
-    var COUNT = isMobile ? 46 : 90;
+    var COUNT = isMobile ? 60 : 120;
     var DEPTH = 520;              // z range of the particle box
     var FOCAL = 520;              // perspective focal length
     var LINK_DIST = 110;          // 2D link distance (px, after projection)
@@ -44,7 +44,7 @@
           x: (Math.random() - 0.5) * W * 1.15,
           y: (Math.random() - 0.5) * H * 1.15,
           z: (Math.random() - 0.5) * DEPTH,
-          r: 0.8 + Math.random() * 1.8,
+          r: 1.1 + Math.random() * 2.4,
           c: COLORS[i % COLORS.length],
           drift: 0.12 + Math.random() * 0.25   // individual vertical drift speed
         });
@@ -66,7 +66,7 @@
 
     function drawFrame(time) {
       ctx.clearRect(0, 0, W, H);
-      rotY += 0.0016;
+      rotY += 0.0026;
       // Ease the camera toward the mouse target.
       camX += (targetCamX - camX) * 0.04;
       camY += (targetCamY - camY) * 0.04;
@@ -77,7 +77,7 @@
         p.y += Math.sin(time * 0.0004 + i) * 0.02 * p.drift; // gentle bob
         var pr = project(p, cos, sin);
         pts.push(pr);
-        var alpha = 0.25 + pr.s * 0.6;
+        var alpha = Math.min(0.95, 0.45 + pr.s * 0.65);
         ctx.beginPath();
         ctx.arc(pr.x, pr.y, Math.max(0.4, p.r * pr.s), 0, Math.PI * 2);
         ctx.fillStyle = 'rgba(' + p.c + ',' + alpha.toFixed(2) + ')';
@@ -93,7 +93,7 @@
             ctx.beginPath();
             ctx.moveTo(pts[a].x, pts[a].y);
             ctx.lineTo(pts[b].x, pts[b].y);
-            ctx.strokeStyle = 'rgba(45,212,191,' + (t * 0.16).toFixed(3) + ')';
+            ctx.strokeStyle = 'rgba(45,212,191,' + (t * 0.30).toFixed(3) + ')';
             ctx.lineWidth = 1;
             ctx.stroke();
           }
@@ -444,4 +444,60 @@
   gsap.registerPlugin(ScrollTrigger);
   gsap.utils.toArray('.section h2').forEach(function(h){gsap.from(h,{y:24,opacity:0,duration:.7,scrollTrigger:{trigger:h,start:'top 88%'}})});
  }
+})();
+
+/* Animation layer 16 Dec 2026: magnetic buttons, photo tilt, card spotlight.
+   Independent IIFE so it runs even if an earlier block returns early.
+   Fine-pointer only; fully off under prefers-reduced-motion. */
+(function () {
+  'use strict';
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+
+  /* Magnetic buttons: pull toward the cursor, spring back on leave. */
+  document.querySelectorAll('.hero-actions .btn, .contact-info .btn, .card-btn').forEach(function (btn) {
+    btn.classList.add('magnetic');
+    btn.addEventListener('mousemove', function (e) {
+      var r = btn.getBoundingClientRect();
+      var dx = e.clientX - (r.left + r.width / 2);
+      var dy = e.clientY - (r.top + r.height / 2);
+      var mx = Math.max(-9, Math.min(9, dx * 0.28));
+      var my = Math.max(-7, Math.min(7, dy * 0.32));
+      btn.style.transform = 'translate(' + mx.toFixed(1) + 'px,' + my.toFixed(1) + 'px)';
+    });
+    btn.addEventListener('mouseleave', function () { btn.style.transform = ''; });
+  });
+
+  /* Photo stage tilt follows the pointer across the hero. */
+  var stage = document.getElementById('photo-stage');
+  var hero = document.querySelector('.hero');
+  if (stage && hero) {
+    var raf = null;
+    hero.addEventListener('mousemove', function (e) {
+      if (raf) return;
+      raf = requestAnimationFrame(function () {
+        raf = null;
+        var r = stage.getBoundingClientRect();
+        var px = (e.clientX - (r.left + r.width / 2)) / r.width;   // ~-1.5..1.5 across hero
+        var py = (e.clientY - (r.top + r.height / 2)) / r.height;
+        px = Math.max(-1, Math.min(1, px));
+        py = Math.max(-1, Math.min(1, py));
+        stage.style.setProperty('--pry', (px * 10).toFixed(2) + 'deg');
+        stage.style.setProperty('--prx', (-py * 8).toFixed(2) + 'deg');
+      });
+    });
+    hero.addEventListener('mouseleave', function () {
+      stage.style.setProperty('--prx', '0deg');
+      stage.style.setProperty('--pry', '0deg');
+    });
+  }
+
+  /* Cursor spotlight position for cards (CSS ::after reads --mx/--my). */
+  document.querySelectorAll('.grid .card').forEach(function (card) {
+    card.addEventListener('mousemove', function (e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100).toFixed(1) + '%');
+      card.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100).toFixed(1) + '%');
+    });
+  });
 })();

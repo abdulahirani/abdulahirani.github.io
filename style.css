@@ -545,3 +545,144 @@ nav a.active { color: var(--text); font-weight: 700; }
 .contact-grid .contact-form{max-width:none;margin:0}
 .contact-grid .share-block{margin-top:28px}
 @media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:28px}}
+
+/* ============================================================
+   Animation layer restored 16 Dec 2026 (same theme colors)
+   - Hero: staggered entrance, brighter particles, parallax
+   - Photo: atom-style tilted orbit rings + satellites + glow
+     (deliberately different from ScanDeepFake's scan circle)
+   - Cards: tilt + cursor spotlight (fixes .card:hover in the
+     redesign block overriding .card.tilting at equal specificity)
+   - Buttons: magnetic pull (JS, fine pointer only)
+   All motion is disabled under prefers-reduced-motion below.
+   ============================================================ */
+
+/* Particles above the grid lines, below the content */
+#hero-canvas { z-index: 1; opacity: .95; }
+
+/* Hero staggered entrance (pure CSS, runs even if JS fails) */
+.hero-text > * { animation: heroRise .85s cubic-bezier(.22, .61, .36, 1) backwards; }
+.hero-text > *:nth-child(2) { animation-delay: .10s; }
+.hero-text > *:nth-child(3) { animation-delay: .20s; }
+.hero-text > *:nth-child(4) { animation-delay: .30s; }
+.hero-text > *:nth-child(5) { animation-delay: .40s; }
+.hero-text > *:nth-child(6) { animation-delay: .50s; }
+.hero .stats { animation: heroRise .85s cubic-bezier(.22, .61, .36, 1) .62s backwards; }
+@keyframes heroRise {
+  from { opacity: 0; transform: translateY(26px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+/* Animated gradient sweep on the name */
+.name-gradient { background-size: 200% 100%; animation: nameSweep 7s ease-in-out infinite alternate; }
+@keyframes nameSweep {
+  from { background-position: 0% 50%; }
+  to   { background-position: 100% 50%; }
+}
+
+/* ---------- Photo orbit effect ---------- */
+.hero-photo { animation: photoFloat 6s ease-in-out infinite alternate; }
+@keyframes photoFloat {
+  from { transform: translateY(-7px); }
+  to   { transform: translateY(9px); }
+}
+.photo-stage {
+  position: relative; width: 320px; height: 320px; max-width: 82vw; aspect-ratio: 1;
+  margin: 26px;
+  transform: perspective(900px) rotateX(var(--prx, 0deg)) rotateY(var(--pry, 0deg));
+  transition: transform .3s ease;
+  transform-style: preserve-3d;
+}
+.photo-stage .profile-photo {
+  position: relative; z-index: 3; width: 100%; height: 100%;
+  border-color: rgba(45, 212, 191, .85);
+  box-shadow: 0 22px 48px rgba(0, 0, 0, .55), 0 0 42px rgba(6, 182, 212, .28), 0 0 0 6px rgba(45, 212, 191, .10);
+}
+/* Pulsing halo behind the photo */
+.photo-glow {
+  position: absolute; inset: -12%; z-index: 0; border-radius: 50%;
+  background: radial-gradient(circle, rgba(20, 184, 166, .42), rgba(124, 92, 255, .20) 55%, transparent 72%);
+  filter: blur(26px);
+  animation: glowPulse 4.5s ease-in-out infinite alternate;
+}
+@keyframes glowPulse {
+  from { opacity: .55; transform: scale(.94); }
+  to   { opacity: 1;   transform: scale(1.06); }
+}
+/* Rotating conic ring hugging the photo */
+.photo-stage::before {
+  content: ""; position: absolute; inset: -11px; z-index: 2; border-radius: 50%;
+  background: conic-gradient(from 0deg, transparent 0 18%, rgba(45, 212, 191, .95) 32%, rgba(6, 182, 212, .95) 44%, transparent 58% 78%, rgba(124, 92, 255, .9) 90%, transparent 100%);
+  -webkit-mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #fff calc(100% - 3px));
+  mask: radial-gradient(farthest-side, transparent calc(100% - 4px), #fff calc(100% - 3px));
+  animation: ringSpin 9s linear infinite;
+  pointer-events: none;
+}
+@keyframes ringSpin { to { transform: rotate(360deg); } }
+/* Tilted elliptical orbits with glowing satellites (atom style) */
+.orbit {
+  position: absolute; z-index: 4; border-radius: 50%; pointer-events: none;
+  border: 1.5px solid rgba(45, 212, 191, .45);
+}
+.orbit-a { inset: -26px; animation: orbitA 11s linear infinite; }
+.orbit-b { inset: -26px; border-color: rgba(124, 92, 255, .5); animation: orbitB 15s linear infinite reverse; }
+.orbit-c { inset: -14px; border-style: dashed; border-color: rgba(79, 156, 249, .4); animation: orbitC 22s linear infinite; }
+@keyframes orbitA {
+  from { transform: rotate(-16deg) scaleY(.42) rotate(0deg); }
+  to   { transform: rotate(-16deg) scaleY(.42) rotate(360deg); }
+}
+@keyframes orbitB {
+  from { transform: rotate(22deg) scaleY(.46) rotate(0deg); }
+  to   { transform: rotate(22deg) scaleY(.46) rotate(360deg); }
+}
+@keyframes orbitC {
+  from { transform: rotate(58deg) scaleY(.55) rotate(0deg); }
+  to   { transform: rotate(58deg) scaleY(.55) rotate(360deg); }
+}
+.orbit .sat {
+  position: absolute; top: -5px; left: 50%; width: 10px; height: 10px; margin-left: -5px;
+  border-radius: 50%; background: var(--accent);
+  box-shadow: 0 0 14px 3px rgba(45, 212, 191, .85);
+}
+.orbit .sat-b { background: #a78bfa; box-shadow: 0 0 14px 3px rgba(124, 92, 255, .85); }
+.orbit .sat-c { width: 7px; height: 7px; background: var(--blue); box-shadow: 0 0 11px 2px rgba(79, 156, 249, .85); }
+@media (max-width: 860px) {
+  .photo-stage { width: 200px; height: 200px; margin: 18px; }
+  .orbit-a, .orbit-b { inset: -17px; }
+  .orbit-c { inset: -9px; }
+}
+
+/* ---------- Card tilt + spotlight (specificity fix) ---------- */
+.grid .card { transition: opacity .6s ease, transform .45s cubic-bezier(.22, .61, .36, 1), border-color .25s ease, box-shadow .3s ease; }
+.grid .card:hover { transform: translateY(-6px); }
+.grid .card.tilting {
+  transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-6px);
+  transition: transform .12s ease-out, border-color .25s ease, box-shadow .3s ease;
+}
+.card::after {
+  content: ""; position: absolute; inset: 0; border-radius: var(--radius);
+  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), rgba(45, 212, 191, .14), transparent 65%);
+  opacity: 0; transition: opacity .3s ease; pointer-events: none;
+}
+.card:hover::after { opacity: 1; }
+/* Cards rise in with their section reveal (carousel inline styles win) */
+.reveal:not(.visible) .grid .card { opacity: 0; transform: translateY(24px); }
+
+/* Magnetic buttons get their transform from JS; keep it smooth */
+.btn.magnetic, .card-btn.magnetic { transition: transform .18s ease-out, border-color .2s ease, box-shadow .25s ease, background .2s ease; will-change: transform; }
+
+/* Section heading underline grows in on reveal */
+.section h2::after { transform-origin: left; }
+.reveal.visible h2::after { animation: underlineGrow .8s cubic-bezier(.22, .61, .36, 1) backwards; }
+@keyframes underlineGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* ---------- Reduced motion: no new animation runs ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-text > *, .hero .stats, .name-gradient,
+  .hero-photo, .photo-glow, .photo-stage::before,
+  .orbit-a, .orbit-b, .orbit-c, .reveal.visible h2::after { animation: none !important; }
+  .hero-text > *, .hero .stats { opacity: 1; transform: none; }
+  .photo-stage { transform: none; transition: none; }
+  .reveal:not(.visible) .grid .card { opacity: 1; transform: none; }
+  .grid .card:hover, .grid .card.tilting { transform: none; }
+  .card::after { display: none; }
+}
