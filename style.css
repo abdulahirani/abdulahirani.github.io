@@ -468,6 +468,9 @@ nav a.active { color: var(--text); font-weight: 700; }
 .app-icon.rewarder { background: linear-gradient(135deg, #eab308, #f97316); }
 .app-icon.pixel { background: linear-gradient(135deg, #ec4899, #8b5cf6); }
 .app-icon.freetoolhub { background: linear-gradient(135deg, #0f172a, #14b8a6); }
+.app-icon.exactform { background: linear-gradient(135deg, #dc2626, #f97316); }
+.app-icon.quizmaster { background: linear-gradient(135deg, #7c3aed, #db2777); }
+.app-icon.photokaro { background: linear-gradient(135deg, #0f766e, #f59e0b); }
 .app-card .badge { margin-top: 16px; }
 .store-note { color: var(--muted); font-size: 0.95rem; margin-top: 28px; }
 

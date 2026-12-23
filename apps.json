@@ -39,15 +39,15 @@
     {
       "id": "askkaro",
       "name": "AskKaro",
-      "status": "in_review",
+      "status": "live",
       "tagline": "AI Chatbot & Ask AI",
       "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
-      "amazon_url": "",
+      "amazon_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
       "website_url": "",
       "category": "Productivity",
       "package": "com.gundkatira.askkaro",
       "version": "1.0.9",
-      "latest_version": "1.0.9",
+      "latest_version": "1.0.10",
       "title": "AskKaro: AI Chatbot & Ask AI",
       "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
       "support_email": "business.gundkatira@gmail.com",
@@ -65,10 +65,10 @@
     {
       "id": "wordfind",
       "name": "Word Find",
-      "status": "in_review",
+      "status": "live",
       "tagline": "Word Puzzle Game",
       "description": "Find hidden words in a grid. 1,000 levels, hints, and daily puzzles.",
-      "amazon_url": "",
+      "amazon_url": "https://www.amazon.com/dp/B0HVYNYB8T",
       "website_url": "",
       "category": "Games",
       "version": "2.1.0",
@@ -89,14 +89,14 @@
     {
       "id": "scandeepfake",
       "name": "ScanDeepFake",
-      "status": "in_review",
+      "status": "live",
       "tagline": "AI Deepfake Detector",
       "description": "Check any photo or video with a real AI deepfake detector. 5 free scans a day.",
-      "amazon_url": "",
+      "amazon_url": "https://www.amazon.com/dp/B0HTPBYYFK",
       "website_url": "https://scandeepfake.web.app",
       "category": "Tools",
       "version": "1.5.2",
-      "latest_version": "1.5.2",
+      "latest_version": "1.5.5",
       "ads": {
         "banner": true,
         "enabled": true,
@@ -108,15 +108,15 @@
     {
       "id": "rewarder",
       "name": "Rewarder",
-      "status": "in_progress",
+      "status": "in_review",
       "tagline": "Tasks & Rewards",
       "description": "Complete simple tasks, spin the wheel and earn points.",
       "amazon_url": "",
       "website_url": "",
       "category": "Entertainment",
       "package": "com.gundkatira.rewarder",
-      "version": "1.0.4",
-      "latest_version": "1.0.4",
+      "version": "1.0.8",
+      "latest_version": "1.0.9",
       "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
       "support_email": "business.gundkatira@gmail.com",
       "update_url": "https://abdulahirani.github.io/apps.html",
@@ -131,15 +131,15 @@
     {
       "id": "pixeleffects",
       "name": "Pixel Effects",
-      "status": "in_progress",
+      "status": "in_review",
       "tagline": "Photo Editor & Filters",
       "description": "Photo editor with 28 filters, 35 pixel effects, stickers, text, frames and beauty tools.",
       "amazon_url": "",
       "website_url": "",
       "category": "Photography",
       "package": "com.gundkatira.pixeleffects",
-      "version": "1.1.4",
-      "latest_version": "1.1.4",
+      "version": "1.1.6",
+      "latest_version": "1.1.6",
       "support_email": "business.gundkatira@gmail.com",
       "update_url": "https://abdulahirani.github.io/apps.html",
       "ads": {
@@ -149,9 +149,87 @@
         "rewarded": true,
         "house": true
       }
+    },
+    {
+      "id": "freetoolhub",
+      "name": "FreeToolHub",
+      "status": "live",
+      "tagline": "64 Free Tools in One App",
+      "description": "64 free tools in one app — PDF, image, text and converter tools, processed on your device.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Tools",
+      "version": "2.9.0",
+      "latest_version": "2.9.0",
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true,
+        "house": true
+      }
+    },
+    {
+      "id": "exactform",
+      "name": "ExactForm PDF Viewer & Editor",
+      "status": "in_review",
+      "tagline": "PDF Viewer & Editor",
+      "description": "Offline PDF viewer and editor — compress documents to exact KB for online forms. No sign-up, no watermark.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Tools",
+      "version": "1.6.0",
+      "latest_version": "1.6.0",
+      "privacy_url": "https://abdulahirani.github.io/exactform/privacy-policy.html",
+      "ads": {
+        "banner": true,
+        "enabled": true,
+        "interstitial": true,
+        "rewarded": true,
+        "house": true
+      }
+    },
+    {
+      "id": "quizmastertv",
+      "name": "QuizMaster TV",
+      "status": "in_review",
+      "tagline": "Family Trivia for Fire TV",
+      "description": "Family trivia game for Fire TV and tablets — 400 questions, 8 categories, 1-4 players pass-the-remote.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Games",
+      "version": "1.4.0",
+      "latest_version": "1.4.0",
+      "privacy_url": "https://abdulahirani.github.io/quizmastertv/privacy-policy.html",
+      "ads": {
+        "banner": false,
+        "enabled": false,
+        "interstitial": false,
+        "rewarded": false,
+        "house": false
+      }
+    },
+    {
+      "id": "photokaro",
+      "name": "PhotoKaro",
+      "status": "in_progress",
+      "tagline": "Share Photos, GIFs & Posts",
+      "description": "Share photos, GIFs and posts with hashtags, categories and comments.",
+      "amazon_url": "",
+      "website_url": "",
+      "category": "Social",
+      "version": "1.8.0",
+      "latest_version": "1.8.0",
+      "ads": {
+        "banner": false,
+        "enabled": false,
+        "interstitial": false,
+        "rewarded": false,
+        "house": false
+      }
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-23",
   "version": 4,
   "house_ads": [
     {
@@ -178,7 +256,7 @@
       "name": "Word Find",
       "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
-      "click_url": "https://drive.google.com/uc?export=download&id=1XYDFeOwlr96Nz9W5fhy9lOC-Go2G1L4P",
+      "click_url": "https://www.amazon.com/dp/B0HVYNYB8T",
       "enabled": true,
       "weight": 1
     },
@@ -187,7 +265,7 @@
       "name": "AskKaro",
       "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
-      "click_url": "https://drive.google.com/uc?export=download&id=1HGHmjpnNpFJzZK7iJmX25K_G3jVrIVEz",
+      "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
       "enabled": true,
       "weight": 1
     },
@@ -205,7 +283,7 @@
       "name": "ScanDeepFake",
       "banner_url": "https://abdulahirani.github.io/house-ads/scandeepfake-banner.webp",
       "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
-      "click_url": "https://drive.google.com/uc?export=download&id=1VpGobdsiRGFghGZDbY1yu9XuAQavlzkl",
+      "click_url": "https://www.amazon.com/dp/B0HTPBYYFK",
       "enabled": true,
       "weight": 1
     },
