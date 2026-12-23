@@ -1,300 +1,395 @@
 {
-  "apps": [
-    {
-      "id": "nuvorapk",
-      "name": "NuvoraPK",
-      "status": "live",
-      "tagline": "Pakistan's Favourite Toy Store",
-      "description": "Buy kids toys online in Pakistan — 11,900+ toys with Cash on Delivery.",
-      "amazon_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
-      "website_url": "https://nuvorapk.bond",
-      "category": "Shopping",
-      "version": "1.3.5",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "sudoku",
-      "name": "Sudoku Daily",
-      "status": "live",
-      "tagline": "Neon Puzzle Game",
-      "description": "A fresh Sudoku puzzle every day in a glowing neon style. Free, offline, no account.",
-      "amazon_url": "https://www.amazon.com/dp/B0HVL1G67N",
-      "website_url": "",
-      "category": "Games",
-      "version": "1.2.7",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "askkaro",
-      "name": "AskKaro",
-      "status": "live",
-      "tagline": "AI Chatbot & Ask AI",
-      "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
-      "amazon_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
-      "website_url": "",
-      "category": "Productivity",
-      "package": "com.gundkatira.askkaro",
-      "version": "1.0.9",
-      "latest_version": "1.0.10",
-      "title": "AskKaro: AI Chatbot & Ask AI",
-      "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
-      "support_email": "business.gundkatira@gmail.com",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "backend_url": "https://askkaro.earnova.workers.dev",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "mrec": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "wordfind",
-      "name": "Word Find",
-      "status": "live",
-      "tagline": "Word Puzzle Game",
-      "description": "Find hidden words in a grid. 1,000 levels, hints, and daily puzzles.",
-      "amazon_url": "https://www.amazon.com/dp/B0HVYNYB8T",
-      "website_url": "",
-      "category": "Games",
-      "version": "2.1.0",
-      "latest_version": "2.1.0",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "iap": {
-        "hints": true,
-        "no_ads": true
-      },
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "scandeepfake",
-      "name": "ScanDeepFake",
-      "status": "live",
-      "tagline": "AI Deepfake Detector",
-      "description": "Check any photo or video with a real AI deepfake detector. 5 free scans a day.",
-      "amazon_url": "https://www.amazon.com/dp/B0HTPBYYFK",
-      "website_url": "https://scandeepfake.web.app",
-      "category": "Tools",
-      "version": "1.5.2",
-      "latest_version": "1.5.5",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "rewarder",
-      "name": "Rewarder",
-      "status": "in_review",
-      "tagline": "Tasks & Rewards",
-      "description": "Complete simple tasks, spin the wheel and earn points.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Entertainment",
-      "package": "com.gundkatira.rewarder",
-      "version": "1.0.8",
-      "latest_version": "1.0.9",
-      "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
-      "support_email": "business.gundkatira@gmail.com",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "pixeleffects",
-      "name": "Pixel Effects",
-      "status": "in_review",
-      "tagline": "Photo Editor & Filters",
-      "description": "Photo editor with 28 filters, 35 pixel effects, stickers, text, frames and beauty tools.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Photography",
-      "package": "com.gundkatira.pixeleffects",
-      "version": "1.1.6",
-      "latest_version": "1.1.6",
-      "support_email": "business.gundkatira@gmail.com",
-      "update_url": "https://abdulahirani.github.io/apps.html",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "freetoolhub",
-      "name": "FreeToolHub",
-      "status": "live",
-      "tagline": "64 Free Tools in One App",
-      "description": "64 free tools in one app — PDF, image, text and converter tools, processed on your device.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Tools",
-      "version": "2.9.0",
-      "latest_version": "2.9.0",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "exactform",
-      "name": "ExactForm PDF Viewer & Editor",
-      "status": "in_review",
-      "tagline": "PDF Viewer & Editor",
-      "description": "Offline PDF viewer and editor — compress documents to exact KB for online forms. No sign-up, no watermark.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Tools",
-      "version": "1.6.0",
-      "latest_version": "1.6.0",
-      "privacy_url": "https://abdulahirani.github.io/exactform/privacy-policy.html",
-      "ads": {
-        "banner": true,
-        "enabled": true,
-        "interstitial": true,
-        "rewarded": true,
-        "house": true
-      }
-    },
-    {
-      "id": "quizmastertv",
-      "name": "QuizMaster TV",
-      "status": "in_review",
-      "tagline": "Family Trivia for Fire TV",
-      "description": "Family trivia game for Fire TV and tablets — 400 questions, 8 categories, 1-4 players pass-the-remote.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Games",
-      "version": "1.4.0",
-      "latest_version": "1.4.0",
-      "privacy_url": "https://abdulahirani.github.io/quizmastertv/privacy-policy.html",
-      "ads": {
-        "banner": false,
-        "enabled": false,
-        "interstitial": false,
-        "rewarded": false,
-        "house": false
-      }
-    },
-    {
-      "id": "photokaro",
-      "name": "PhotoKaro",
-      "status": "in_progress",
-      "tagline": "Share Photos, GIFs & Posts",
-      "description": "Share photos, GIFs and posts with hashtags, categories and comments.",
-      "amazon_url": "",
-      "website_url": "",
-      "category": "Social",
-      "version": "1.8.0",
-      "latest_version": "1.8.0",
-      "ads": {
-        "banner": false,
-        "enabled": false,
-        "interstitial": false,
-        "rewarded": false,
-        "house": false
-      }
+ "apps": [
+  {
+   "id": "nuvorapk",
+   "name": "NuvoraPK",
+   "status": "live",
+   "tagline": "Pakistan's Favourite Toy Store",
+   "description": "Buy kids toys online in Pakistan — 11,900+ toys with Cash on Delivery.",
+   "amazon_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
+   "website_url": "https://nuvorapk.bond",
+   "category": "Shopping",
+   "version": "1.3.5",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "unity",
+     "admob",
+     "house"
+    ],
+    "unity_enabled": true,
+    "admob_enabled": true,
+    "house_enabled": true,
+    "admob_app_id": "ca-app-pub-5955602053283707~6178355830",
+    "admob_units": {
+     "banner": "ca-app-pub-5955602053283707/8386725937",
+     "interstitial": "ca-app-pub-5955602053283707/7073644263",
+     "rewarded": "ca-app-pub-5955602053283707/7951611669",
+     "rewarded_interstitial": "ca-app-pub-5955602053283707/7212235909",
+     "native": "ca-app-pub-5955602053283707/7244025492",
+     "app_open": "ca-app-pub-5955602053283707/7485221158"
     }
-  ],
-  "updated": "2026-12-23",
-  "version": 4,
-  "house_ads": [
-    {
-      "id": "rewarder",
-      "name": "Rewarder",
-      "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
-      "click_url": "https://drive.google.com/uc?export=download&id=19XkbxQ1kJrnyNVWlRu1iX32OA2rxBI7M",
-      "enabled": true,
-      "weight": 2,
-      "recommended": true
-    },
-    {
-      "id": "sudoku",
-      "name": "Sudoku Daily",
-      "banner_url": "https://abdulahirani.github.io/house-ads/sudoku-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/sudoku-interstitial.webp",
-      "click_url": "https://www.amazon.com/dp/B0HVL1G67N",
-      "enabled": true,
-      "weight": 1
-    },
-    {
-      "id": "wordfind",
-      "name": "Word Find",
-      "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
-      "click_url": "https://www.amazon.com/dp/B0HVYNYB8T",
-      "enabled": true,
-      "weight": 1
-    },
-    {
-      "id": "askkaro",
-      "name": "AskKaro",
-      "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
-      "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
-      "enabled": true,
-      "weight": 1
-    },
-    {
-      "id": "pixeleffects",
-      "name": "Pixel Effects",
-      "banner_url": "https://abdulahirani.github.io/house-ads/pixeleffects-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/pixeleffects-interstitial.webp",
-      "click_url": "https://drive.google.com/uc?export=download&id=1EDanPlYkERBt4-JvilOsjqstwWGwWNQH",
-      "enabled": true,
-      "weight": 1
-    },
-    {
-      "id": "scandeepfake",
-      "name": "ScanDeepFake",
-      "banner_url": "https://abdulahirani.github.io/house-ads/scandeepfake-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
-      "click_url": "https://www.amazon.com/dp/B0HTPBYYFK",
-      "enabled": true,
-      "weight": 1
-    },
-    {
-      "id": "nuvorapk",
-      "name": "NuvoraPK",
-      "banner_url": "https://abdulahirani.github.io/house-ads/nuvorapk-banner.webp",
-      "interstitial_url": "https://abdulahirani.github.io/house-ads/nuvorapk-interstitial.webp",
-      "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
-      "enabled": true,
-      "weight": 1
+   }
+  },
+  {
+   "id": "sudoku",
+   "name": "Sudoku Daily",
+   "status": "live",
+   "tagline": "Neon Puzzle Game",
+   "description": "A fresh Sudoku puzzle every day in a glowing neon style. Free, offline, no account.",
+   "amazon_url": "https://www.amazon.com/dp/B0HVL1G67N",
+   "website_url": "",
+   "category": "Games",
+   "version": "1.2.7",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "unity",
+     "admob",
+     "house"
+    ],
+    "unity_enabled": true,
+    "admob_enabled": true,
+    "house_enabled": true,
+    "admob_app_id": "ca-app-pub-5955602053283707~7551147258",
+    "admob_units": {
+     "banner": "ca-app-pub-5955602053283707/7627168876",
+     "interstitial": "ca-app-pub-5955602053283707/9570805931",
+     "rewarded": "ca-app-pub-5955602053283707/8257724267",
+     "rewarded_interstitial": "ca-app-pub-5955602053283707/6940773167",
+     "native": "ca-app-pub-5955602053283707/5627691497",
+     "app_open": "ca-app-pub-5955602053283707/8688969100"
     }
-  ]
+   }
+  },
+  {
+   "id": "askkaro",
+   "name": "AskKaro",
+   "status": "live",
+   "tagline": "AI Chatbot & Ask AI",
+   "description": "Free AI chatbot in Urdu and English. Ask anything — a generous 150 free messages a day, streaming replies, no sign-up.",
+   "amazon_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
+   "website_url": "",
+   "category": "Productivity",
+   "package": "com.gundkatira.askkaro",
+   "version": "1.0.9",
+   "latest_version": "1.0.10",
+   "title": "AskKaro: AI Chatbot & Ask AI",
+   "privacy_url": "https://abdulahirani.github.io/askkaro/privacy-policy.html",
+   "support_email": "business.gundkatira@gmail.com",
+   "update_url": "https://abdulahirani.github.io/apps.html",
+   "backend_url": "https://askkaro.earnova.workers.dev",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "mrec": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "unity",
+     "admob",
+     "house"
+    ],
+    "unity_enabled": true,
+    "admob_enabled": true,
+    "house_enabled": true,
+    "admob_app_id": "ca-app-pub-5955602053283707~7748110889",
+    "admob_units": {
+     "banner": "ca-app-pub-5955602053283707/1524794959",
+     "interstitial": "ca-app-pub-5955602053283707/1385194159",
+     "rewarded": "ca-app-pub-5955602053283707/6585549940",
+     "rewarded_interstitial": "ca-app-pub-5955602053283707/3819785801",
+     "native": "ca-app-pub-5955602053283707/3141128958",
+     "app_open": "ca-app-pub-5955602053283707/2949557264"
+    }
+   }
+  },
+  {
+   "id": "wordfind",
+   "name": "Word Find",
+   "status": "live",
+   "tagline": "Word Puzzle Game",
+   "description": "Find hidden words in a grid. 1,000 levels, hints, and daily puzzles.",
+   "amazon_url": "https://www.amazon.com/dp/B0HVYNYB8T",
+   "website_url": "",
+   "category": "Games",
+   "version": "2.1.0",
+   "latest_version": "2.1.0",
+   "update_url": "https://abdulahirani.github.io/apps.html",
+   "iap": {
+    "hints": true,
+    "no_ads": true
+   },
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "unity",
+     "admob",
+     "house"
+    ],
+    "unity_enabled": true,
+    "admob_enabled": true,
+    "house_enabled": true,
+    "admob_app_id": "ca-app-pub-5955602053283707~9351314084",
+    "admob_units": {
+     "banner": "ca-app-pub-5955602053283707/6533579054",
+     "interstitial": "ca-app-pub-5955602053283707/3492482747",
+     "rewarded": "ca-app-pub-5955602053283707/6429637272",
+     "rewarded_interstitial": "ca-app-pub-5955602053283707/4350268845",
+     "native": "ca-app-pub-5955602053283707/8358805772",
+     "app_open": "ca-app-pub-5955602053283707/3354404459"
+    }
+   }
+  },
+  {
+   "id": "scandeepfake",
+   "name": "ScanDeepFake",
+   "status": "live",
+   "tagline": "AI Deepfake Detector",
+   "description": "Check any photo or video with a real AI deepfake detector. 5 free scans a day.",
+   "amazon_url": "https://www.amazon.com/dp/B0HTPBYYFK",
+   "website_url": "https://scandeepfake.web.app",
+   "category": "Tools",
+   "version": "1.5.2",
+   "latest_version": "1.5.5",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "unity",
+     "admob",
+     "house"
+    ],
+    "unity_enabled": true,
+    "admob_enabled": true,
+    "house_enabled": true,
+    "admob_app_id": "ca-app-pub-5955602053283707~9794167219",
+    "admob_units": {
+     "banner": "ca-app-pub-5955602053283707/1274522671",
+     "interstitial": "ca-app-pub-5955602053283707/2813825892",
+     "rewarded": "ca-app-pub-5955602053283707/5022195999",
+     "rewarded_interstitial": "ca-app-pub-5955602053283707/4558152406",
+     "native": "ca-app-pub-5955602053283707/7435597182",
+     "app_open": "ca-app-pub-5955602053283707/6561499216"
+    }
+   }
+  },
+  {
+   "id": "rewarder",
+   "name": "Rewarder",
+   "status": "in_review",
+   "tagline": "Tasks & Rewards",
+   "description": "Complete simple tasks, spin the wheel and earn points.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Entertainment",
+   "package": "com.gundkatira.rewarder",
+   "version": "1.0.8",
+   "latest_version": "1.0.9",
+   "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
+   "support_email": "business.gundkatira@gmail.com",
+   "update_url": "https://abdulahirani.github.io/apps.html",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   }
+  },
+  {
+   "id": "pixeleffects",
+   "name": "Pixel Effects",
+   "status": "in_review",
+   "tagline": "Photo Editor & Filters",
+   "description": "Photo editor with 28 filters, 35 pixel effects, stickers, text, frames and beauty tools.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Photography",
+   "package": "com.gundkatira.pixeleffects",
+   "version": "1.1.6",
+   "latest_version": "1.1.6",
+   "support_email": "business.gundkatira@gmail.com",
+   "update_url": "https://abdulahirani.github.io/apps.html",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   }
+  },
+  {
+   "id": "freetoolhub",
+   "name": "FreeToolHub",
+   "status": "live",
+   "tagline": "64 Free Tools in One App",
+   "description": "64 free tools in one app — PDF, image, text and converter tools, processed on your device.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Tools",
+   "version": "2.9.0",
+   "latest_version": "2.9.0",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   }
+  },
+  {
+   "id": "exactform",
+   "name": "ExactForm PDF Viewer & Editor",
+   "status": "in_review",
+   "tagline": "PDF Viewer & Editor",
+   "description": "Offline PDF viewer and editor — compress documents to exact KB for online forms. No sign-up, no watermark.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Tools",
+   "version": "1.6.0",
+   "latest_version": "1.6.0",
+   "privacy_url": "https://abdulahirani.github.io/exactform/privacy-policy.html",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   }
+  },
+  {
+   "id": "quizmastertv",
+   "name": "QuizMaster TV",
+   "status": "in_review",
+   "tagline": "Family Trivia for Fire TV",
+   "description": "Family trivia game for Fire TV and tablets — 400 questions, 8 categories, 1-4 players pass-the-remote.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Games",
+   "version": "1.4.0",
+   "latest_version": "1.4.0",
+   "privacy_url": "https://abdulahirani.github.io/quizmastertv/privacy-policy.html",
+   "ads": {
+    "banner": false,
+    "enabled": false,
+    "interstitial": false,
+    "rewarded": false,
+    "house": false
+   }
+  },
+  {
+   "id": "photokaro",
+   "name": "PhotoKaro",
+   "status": "in_progress",
+   "tagline": "Share Photos, GIFs & Posts",
+   "description": "Share photos, GIFs and posts with hashtags, categories and comments.",
+   "amazon_url": "",
+   "website_url": "",
+   "category": "Social",
+   "version": "1.8.0",
+   "latest_version": "1.8.0",
+   "ads": {
+    "banner": false,
+    "enabled": false,
+    "interstitial": false,
+    "rewarded": false,
+    "house": false
+   }
+  }
+ ],
+ "updated": "2026-12-23",
+ "version": 4,
+ "house_ads": [
+  {
+   "id": "rewarder",
+   "name": "Rewarder",
+   "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
+   "click_url": "https://drive.google.com/uc?export=download&id=19XkbxQ1kJrnyNVWlRu1iX32OA2rxBI7M",
+   "enabled": true,
+   "weight": 2,
+   "recommended": true
+  },
+  {
+   "id": "sudoku",
+   "name": "Sudoku Daily",
+   "banner_url": "https://abdulahirani.github.io/house-ads/sudoku-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/sudoku-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HVL1G67N",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "wordfind",
+   "name": "Word Find",
+   "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HVYNYB8T",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "askkaro",
+   "name": "AskKaro",
+   "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "pixeleffects",
+   "name": "Pixel Effects",
+   "banner_url": "https://abdulahirani.github.io/house-ads/pixeleffects-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/pixeleffects-interstitial.webp",
+   "click_url": "https://drive.google.com/uc?export=download&id=1EDanPlYkERBt4-JvilOsjqstwWGwWNQH",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "scandeepfake",
+   "name": "ScanDeepFake",
+   "banner_url": "https://abdulahirani.github.io/house-ads/scandeepfake-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HTPBYYFK",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "nuvorapk",
+   "name": "NuvoraPK",
+   "banner_url": "https://abdulahirani.github.io/house-ads/nuvorapk-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/nuvorapk-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
+   "enabled": true,
+   "weight": 1
+  }
+ ]
 }
