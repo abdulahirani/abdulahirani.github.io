@@ -34,7 +34,18 @@
      "rewarded_interstitial": "ca-app-pub-5955602053283707/7212235909",
      "native": "ca-app-pub-5955602053283707/7244025492",
      "app_open": "ca-app-pub-5955602053283707/7485221158"
-    }
+    },
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ]
    }
   },
   {
@@ -71,7 +82,18 @@
      "rewarded_interstitial": "ca-app-pub-5955602053283707/6940773167",
      "native": "ca-app-pub-5955602053283707/5627691497",
      "app_open": "ca-app-pub-5955602053283707/8688969100"
-    }
+    },
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ]
    }
   },
   {
@@ -116,7 +138,18 @@
      "rewarded_interstitial": "ca-app-pub-5955602053283707/3819785801",
      "native": "ca-app-pub-5955602053283707/3141128958",
      "app_open": "ca-app-pub-5955602053283707/2949557264"
-    }
+    },
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ]
    }
   },
   {
@@ -159,7 +192,18 @@
      "rewarded_interstitial": "ca-app-pub-5955602053283707/4350268845",
      "native": "ca-app-pub-5955602053283707/8358805772",
      "app_open": "ca-app-pub-5955602053283707/3354404459"
-    }
+    },
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ]
    }
   },
   {
@@ -197,7 +241,18 @@
      "rewarded_interstitial": "ca-app-pub-5955602053283707/4558152406",
      "native": "ca-app-pub-5955602053283707/7435597182",
      "app_open": "ca-app-pub-5955602053283707/6561499216"
-    }
+    },
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ]
    }
   },
   {
