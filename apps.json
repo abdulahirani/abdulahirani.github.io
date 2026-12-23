@@ -45,6 +45,11 @@
      "banner",
      "interstitial",
      "rewarded"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
     ]
    }
   },
@@ -93,6 +98,11 @@
      "banner",
      "interstitial",
      "rewarded"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
     ]
    }
   },
@@ -149,6 +159,11 @@
      "banner",
      "interstitial",
      "rewarded"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
     ]
    }
   },
@@ -203,6 +218,11 @@
      "banner",
      "interstitial",
      "rewarded"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
     ]
    }
   },
@@ -252,6 +272,11 @@
      "banner",
      "interstitial",
      "rewarded"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
     ]
    }
   },
