@@ -370,7 +370,7 @@
    "status": "live",
    "tagline": "PDF Viewer & Editor",
    "description": "Offline PDF viewer and editor — compress documents to exact KB for online forms. No sign-up, no watermark.",
-   "amazon_url": "",
+   "amazon_url": "https://www.amazon.com/dp/B0HX4HPB13",
    "website_url": "",
    "category": "Tools",
    "version": "1.6.0",
@@ -553,6 +553,15 @@
    "banner_url": "https://abdulahirani.github.io/house-ads/nuvorapk-banner.webp",
    "interstitial_url": "https://abdulahirani.github.io/house-ads/nuvorapk-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "exactform",
+   "name": "ExactForm",
+   "banner_url": "https://abdulahirani.github.io/house-ads/exactform-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/exactform-interstitial.webp",
+   "click_url": "https://www.amazon.com/dp/B0HX4HPB13",
    "enabled": true,
    "weight": 1
   }
