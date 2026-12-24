@@ -422,6 +422,71 @@
     "rewarded": false,
     "house": false
    }
+  },
+  {
+   "id": "calckaro",
+   "name": "CalcKaro",
+   "status": "in_progress",
+   "tagline": "All in One Calculator",
+   "description": "Simple, scientific, zakat, EMI, unit and currency calculators with themes.",
+   "amazon_url": "",
+   "website_url": "https://abdulahirani.github.io/apps.html",
+   "category": "Tools",
+   "version": "1.0.0",
+   "latest_version": "1.0.0",
+   "update_url": "https://abdulahirani.github.io/apps.html",
+   "ads": {
+    "banner": true,
+    "enabled": true,
+    "interstitial": true,
+    "rewarded": true,
+    "house": true
+   },
+   "ads_config": {
+    "priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "banner_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "interstitial_priority": [
+     "admob",
+     "unity",
+     "house"
+    ],
+    "rewarded_priority": [
+     "admob",
+     "unity"
+    ],
+    "preload_on_open": true,
+    "preload_formats": [
+     "banner",
+     "interstitial",
+     "rewarded"
+    ],
+    "admob_enabled": false,
+    "unity_enabled": false,
+    "house_enabled": true,
+    "note": "AdMob and Unity IDs pending from Gund; house ads only until then."
+   },
+   "currency_rates": {
+    "base": "PKR",
+    "updated": "2026-12-24",
+    "note": "Approximate rates, not live",
+    "rates": {
+     "PKR": 1,
+     "USD": 0.0036,
+     "EUR": 0.0033,
+     "GBP": 0.0028,
+     "SAR": 0.0135,
+     "AED": 0.0132,
+     "INR": 0.3
+    }
+   }
   }
  ],
  "updated": "2026-12-24",
