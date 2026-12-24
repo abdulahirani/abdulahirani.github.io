@@ -303,14 +303,14 @@
   {
    "id": "rewarder",
    "name": "Rewarder",
-   "status": "in_review",
+   "status": "live",
    "tagline": "Tasks & Rewards",
    "description": "Complete simple tasks, spin the wheel and earn points.",
-   "amazon_url": "",
+   "amazon_url": "https://www.amazon.com/dp/B0HWF15GCZ",
    "website_url": "",
    "category": "Entertainment",
    "package": "com.gundkatira.rewarder",
-   "version": "1.0.8",
+   "version": "1.0.9",
    "latest_version": "1.0.9",
    "privacy_url": "https://abdulahirani.github.io/rewarder/privacy-policy.html",
    "support_email": "business.gundkatira@gmail.com",
@@ -424,7 +424,7 @@
    }
   }
  ],
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "version": 4,
  "house_ads": [
   {
@@ -432,7 +432,7 @@
    "name": "Rewarder",
    "banner_url": "https://abdulahirani.github.io/house-ads/rewarder-banner.webp",
    "interstitial_url": "https://abdulahirani.github.io/house-ads/rewarder-interstitial.webp",
-   "click_url": "https://drive.google.com/uc?export=download&id=19XkbxQ1kJrnyNVWlRu1iX32OA2rxBI7M",
+   "click_url": "https://www.amazon.com/dp/B0HWF15GCZ",
    "enabled": true,
    "weight": 2,
    "recommended": true
