@@ -321,7 +321,8 @@
     "interstitial": true,
     "rewarded": true,
     "house": true
-   }
+   },
+   "apkpure_url": "https://apkpure.com/p/com.gundkatira.rewarder"
   },
   {
    "id": "pixeleffects",
@@ -407,14 +408,14 @@
   {
    "id": "photokaro",
    "name": "PhotoKaro",
-   "status": "in_progress",
+   "status": "live",
    "tagline": "Share Photos, GIFs & Posts",
    "description": "Share photos, GIFs and posts with hashtags, categories and comments.",
    "amazon_url": "",
    "website_url": "",
    "category": "Social",
-   "version": "1.8.0",
-   "latest_version": "1.8.0",
+   "version": "1.55.0",
+   "latest_version": "1.55.0",
    "ads": {
     "banner": false,
     "enabled": false,
@@ -426,14 +427,14 @@
   {
    "id": "calckaro",
    "name": "CalcKaro",
-   "status": "in_progress",
+   "status": "live",
    "tagline": "All in One Calculator",
    "description": "Simple, scientific, zakat, EMI, unit and currency calculators with themes.",
    "amazon_url": "",
-   "website_url": "https://abdulahirani.github.io/apps.html",
+   "website_url": "https://www.appsons.com/apps/calckaro",
    "category": "Tools",
-   "version": "1.0.0",
-   "latest_version": "1.0.0",
+   "version": "1.5.0",
+   "latest_version": "1.5.0",
    "update_url": "https://abdulahirani.github.io/apps.html",
    "ads": {
     "banner": true,
@@ -469,9 +470,8 @@
      "rewarded"
     ],
     "admob_enabled": false,
-    "unity_enabled": false,
-    "house_enabled": true,
-    "note": "AdMob and Unity IDs pending from Gund; house ads only until then."
+    "unity_enabled": true,
+    "house_enabled": true
    },
    "currency_rates": {
     "base": "PKR",
@@ -486,11 +486,12 @@
      "AED": 0.0132,
      "INR": 0.3
     }
-   }
+   },
+   "appsons_url": "https://www.appsons.com/apps/calckaro"
   }
  ],
- "updated": "2026-12-24",
- "version": 4,
+ "updated": "2027-01-01",
+ "version": 5,
  "house_ads": [
   {
    "id": "rewarder",
@@ -500,7 +501,12 @@
    "click_url": "https://www.amazon.com/dp/B0HWF15GCZ",
    "enabled": true,
    "weight": 2,
-   "recommended": true
+   "recommended": true,
+   "store_urls": {
+    "amazon": "https://www.amazon.com/dp/B0HWF15GCZ",
+    "apkpure": "https://apkpure.com/p/com.gundkatira.rewarder"
+   },
+   "type": "app"
   },
   {
    "id": "sudoku",
@@ -509,7 +515,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/sudoku-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HVL1G67N",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "wordfind",
@@ -518,7 +525,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HVYNYB8T",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "askkaro",
@@ -527,7 +535,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "pixeleffects",
@@ -536,7 +545,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/pixeleffects-interstitial.webp",
    "click_url": "https://drive.google.com/uc?export=download&id=1EDanPlYkERBt4-JvilOsjqstwWGwWNQH",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "scandeepfake",
@@ -545,7 +555,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/scandeepfake-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HTPBYYFK",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "nuvorapk",
@@ -554,7 +565,8 @@
    "interstitial_url": "https://abdulahirani.github.io/house-ads/nuvorapk-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "type": "app"
   },
   {
    "id": "exactform",
@@ -562,6 +574,57 @@
    "banner_url": "https://abdulahirani.github.io/house-ads/exactform-banner.webp",
    "interstitial_url": "https://abdulahirani.github.io/house-ads/exactform-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HX4HPB13",
+   "enabled": true,
+   "weight": 1,
+   "type": "app"
+  },
+  {
+   "id": "calckaro",
+   "type": "app",
+   "name": "CalcKaro",
+   "banner_url": "https://abdulahirani.github.io/assets/projects/calckaro.webp",
+   "interstitial_url": "https://abdulahirani.github.io/assets/projects/calckaro.webp",
+   "click_url": "https://www.appsons.com/apps/calckaro",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "freetoolhub",
+   "type": "app",
+   "name": "FreeToolHub",
+   "banner_url": "https://abdulahirani.github.io/assets/projects/freetoolhub.webp",
+   "interstitial_url": "https://abdulahirani.github.io/assets/projects/freetoolhub.webp",
+   "click_url": "https://abdulahirani.github.io/apps.html",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "book-cryptograms",
+   "type": "book",
+   "name": "Large Print Cryptograms for Seniors",
+   "banner_url": "https://abdulahirani.github.io/assets/books/cryptograms.webp",
+   "interstitial_url": "https://abdulahirani.github.io/assets/books/cryptograms.webp",
+   "click_url": "https://www.amazon.com/dp/B0HYJHRBFD",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "book-road-trip",
+   "type": "book",
+   "name": "Road Trip Trivia, Jokes & Logic for Kids",
+   "banner_url": "https://abdulahirani.github.io/assets/books/road-trip.webp",
+   "interstitial_url": "https://abdulahirani.github.io/assets/books/road-trip.webp",
+   "click_url": "https://www.amazon.com/dp/B0HXKQSBNK",
+   "enabled": true,
+   "weight": 1
+  },
+  {
+   "id": "book-seniors-logic",
+   "type": "book",
+   "name": "Large-Print Logic & Word Puzzles for Seniors",
+   "banner_url": "https://abdulahirani.github.io/assets/books/seniors-logic.webp",
+   "interstitial_url": "https://abdulahirani.github.io/assets/books/seniors-logic.webp",
+   "click_url": "https://www.amazon.com/dp/B0HXKWMBT8",
    "enabled": true,
    "weight": 1
   }
