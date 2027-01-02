@@ -188,8 +188,8 @@
    "amazon_url": "https://www.amazon.com/dp/B0HVYNYB8T",
    "website_url": "",
    "category": "Games",
-   "version": "2.1.0",
-   "latest_version": "2.1.0",
+   "version": "3.8.0",
+   "latest_version": "3.8.0",
    "update_url": "https://abdulahirani.github.io/apps.html",
    "iap": {
     "hints": true,
@@ -490,8 +490,8 @@
    "appsons_url": "https://www.appsons.com/apps/calckaro"
   }
  ],
- "updated": "2027-01-01",
- "version": 5,
+ "updated": "2027-01-02",
+ "version": 6,
  "house_ads": [
   {
    "id": "rewarder",
@@ -523,7 +523,7 @@
    "name": "Word Find",
    "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
    "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
-   "click_url": "https://www.amazon.com/dp/B0HVYNYB8T",
+   "click_url": "https://www.appsons.com/apps/word-find-word-search-puzzle",
    "enabled": true,
    "weight": 1,
    "type": "app"
