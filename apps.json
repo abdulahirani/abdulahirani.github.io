@@ -491,7 +491,7 @@
   }
  ],
  "updated": "2027-01-02",
- "version": 6,
+ "version": 7,
  "house_ads": [
   {
    "id": "rewarder",
@@ -506,7 +506,13 @@
     "amazon": "https://www.amazon.com/dp/B0HWF15GCZ",
     "apkpure": "https://apkpure.com/p/com.gundkatira.rewarder"
    },
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "sudoku",
@@ -516,7 +522,13 @@
    "click_url": "https://www.amazon.com/dp/B0HVL1G67N",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "wordfind",
@@ -526,7 +538,13 @@
    "click_url": "https://www.appsons.com/apps/word-find-word-search-puzzle",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "askkaro",
@@ -536,7 +554,13 @@
    "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "pixeleffects",
@@ -546,7 +570,13 @@
    "click_url": "https://drive.google.com/uc?export=download&id=1EDanPlYkERBt4-JvilOsjqstwWGwWNQH",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "scandeepfake",
@@ -556,7 +586,13 @@
    "click_url": "https://www.amazon.com/dp/B0HTPBYYFK",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "nuvorapk",
@@ -566,7 +602,13 @@
    "click_url": "https://www.amazon.com/dp/B0HGDTZ3K2",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "exactform",
@@ -576,57 +618,109 @@
    "click_url": "https://www.amazon.com/dp/B0HX4HPB13",
    "enabled": true,
    "weight": 1,
-   "type": "app"
+   "type": "app",
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "calckaro",
    "type": "app",
    "name": "CalcKaro",
-   "banner_url": "https://abdulahirani.github.io/assets/projects/calckaro.webp",
-   "interstitial_url": "https://abdulahirani.github.io/assets/projects/calckaro.webp",
+   "banner_url": "https://abdulahirani.github.io/house-ads/calckaro-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/calckaro-interstitial.webp",
    "click_url": "https://www.appsons.com/apps/calckaro",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "freetoolhub",
    "type": "app",
    "name": "FreeToolHub",
-   "banner_url": "https://abdulahirani.github.io/assets/projects/freetoolhub.webp",
-   "interstitial_url": "https://abdulahirani.github.io/assets/projects/freetoolhub.webp",
+   "banner_url": "https://abdulahirani.github.io/house-ads/freetoolhub-banner.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/freetoolhub-interstitial.webp",
    "click_url": "https://abdulahirani.github.io/apps.html",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "banner_enabled": true,
+   "formats": [
+    "banner",
+    "interstitial"
+   ],
+   "cta": "Download"
   },
   {
    "id": "book-cryptograms",
    "type": "book",
    "name": "Large Print Cryptograms for Seniors",
-   "banner_url": "https://abdulahirani.github.io/assets/books/cryptograms.webp",
-   "interstitial_url": "https://abdulahirani.github.io/assets/books/cryptograms.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/book-cryptograms-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HYJHRBFD",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "banner_enabled": false,
+   "formats": [
+    "interstitial"
+   ],
+   "cta": "Get the Book"
   },
   {
    "id": "book-road-trip",
    "type": "book",
    "name": "Road Trip Trivia, Jokes & Logic for Kids",
-   "banner_url": "https://abdulahirani.github.io/assets/books/road-trip.webp",
-   "interstitial_url": "https://abdulahirani.github.io/assets/books/road-trip.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/book-road-trip-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HXKQSBNK",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "banner_enabled": false,
+   "formats": [
+    "interstitial"
+   ],
+   "cta": "Get the Book"
   },
   {
    "id": "book-seniors-logic",
    "type": "book",
    "name": "Large-Print Logic & Word Puzzles for Seniors",
-   "banner_url": "https://abdulahirani.github.io/assets/books/seniors-logic.webp",
-   "interstitial_url": "https://abdulahirani.github.io/assets/books/seniors-logic.webp",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/book-seniors-logic-interstitial.webp",
    "click_url": "https://www.amazon.com/dp/B0HXKWMBT8",
    "enabled": true,
-   "weight": 1
+   "weight": 1,
+   "banner_enabled": false,
+   "formats": [
+    "interstitial"
+   ],
+   "cta": "Get the Book"
   }
- ]
+ ],
+ "house_ads_config": {
+  "banner": {
+   "width": 1280,
+   "height": 200,
+   "fit": "contain",
+   "cta": "Download",
+   "left_right_gap_px": 24,
+   "ad_tag": true,
+   "note": "Composed banner: icon left, name+tagline, Download pill right. Render full image, do not crop/squeeze."
+  },
+  "interstitial": {
+   "width": 1080,
+   "height": 1920,
+   "fit": "contain",
+   "cta": "Download Free",
+   "ad_tag": true
+  },
+  "books_in_banner": false,
+  "books_in_interstitial": true,
+  "rewarded_house": false,
+  "recommended_id": "rewarder"
+ }
 }
