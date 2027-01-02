@@ -491,7 +491,7 @@
   }
  ],
  "updated": "2027-01-02",
- "version": 7,
+ "version": 8,
  "house_ads": [
   {
    "id": "rewarder",
@@ -533,8 +533,8 @@
   {
    "id": "wordfind",
    "name": "Word Find",
-   "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp",
-   "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp",
+   "banner_url": "https://abdulahirani.github.io/house-ads/wordfind-banner.webp?v=8",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/wordfind-interstitial.webp?v=8",
    "click_url": "https://www.appsons.com/apps/word-find-word-search-puzzle",
    "enabled": true,
    "weight": 1,
@@ -549,8 +549,8 @@
   {
    "id": "askkaro",
    "name": "AskKaro",
-   "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp",
-   "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp",
+   "banner_url": "https://abdulahirani.github.io/house-ads/askkaro-banner.webp?v=8",
+   "interstitial_url": "https://abdulahirani.github.io/house-ads/askkaro-interstitial.webp?v=8",
    "click_url": "https://www.amazon.com/dp/B0HVYD6Z3Y",
    "enabled": true,
    "weight": 1,
